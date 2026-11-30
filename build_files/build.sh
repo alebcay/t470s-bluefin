@@ -20,6 +20,21 @@ with open('/ctx/rpms.remove.yaml') as f:
 ")
 dnf5 -y remove ${REMOVE_PACKAGES}
 
+# ---------------------------------------------------------------------------
+# Remove the Compass launcher.
+# ---------------------------------------------------------------------------
+COMPASS_FILES=(
+  /usr/share/ublue-os/homebrew/preinstall.d/compass.Brewfile
+  /usr/lib/systemd/user/compass.service
+  /usr/lib/systemd/user-preset/01-compass.preset
+  /etc/systemd/user/graphical-session.target.wants/compass.service
+  /usr/share/glib-2.0/schemas/zz1-bluefin-compass.gschema.override
+  /etc/dconf/db/distro.d/07-bluefin-compass
+)
+rm -f "${COMPASS_FILES[@]}"
+glib-compile-schemas /usr/share/glib-2.0/schemas
+dconf update
+
 # Use lockfile-based package management with download cache.
 CACHE_DIR=/rpm-cache
 if [ -d "$CACHE_DIR" ] && [ -n "$(ls -A "$CACHE_DIR" 2>/dev/null)" ]; then
