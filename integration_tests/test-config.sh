@@ -20,6 +20,15 @@ REQUIRED_FILES=(
 	/usr/share/fonts/archivo/OFL.txt
 )
 
+FORBIDDEN_FILES=(
+	/usr/share/ublue-os/homebrew/preinstall.d/compass.Brewfile
+	/usr/lib/systemd/user/compass.service
+	/usr/lib/systemd/user-preset/01-compass.preset
+	/etc/systemd/user/graphical-session.target.wants/compass.service
+	/usr/share/glib-2.0/schemas/zz1-bluefin-compass.gschema.override
+	/etc/dconf/db/distro.d/07-bluefin-compass
+)
+
 FAILED=0
 
 fail() {
@@ -33,6 +42,15 @@ for FILE in "${REQUIRED_FILES[@]}"; do
 		echo "OK: ${FILE}"
 	else
 		fail "${FILE} does not exist"
+	fi
+done
+
+echo 'Checking removed files...'
+for FILE in "${FORBIDDEN_FILES[@]}"; do
+	if [ -e "$FILE" ] || [ -L "$FILE" ]; then
+		fail "${FILE} should have been removed"
+	else
+		echo "OK: absent ${FILE}"
 	fi
 done
 
