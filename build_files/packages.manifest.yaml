@@ -16,6 +16,12 @@ data:
       baseurl: https://fedoraproject-updates-archive.fedoraproject.org/fedora/45/$arch/
   packages:
     noarch:
+      - name: 0xproto-nerd-fonts
+        repo_id: terra
+        location: 0xproto-nerd-fonts-0:3.5.1-4.fc45.noarch.rpm
+        checksum: sha256:04925d5b77cc0c7e6099c06a3d3b29f9f335aee8ef0b50523379cd1c70f9dfe0
+        size: 3424206
+        evr: 3.5.1-4.fc45
       - name: abattis-cantarell-vf-fonts
         repo_id: fedora
         location: Packages/a/abattis-cantarell-vf-fonts-0.301-18.fc45.noarch.rpm
@@ -3030,11 +3036,11 @@ data:
         size: 258963
         evr: 1.61-2.fc45
       - name: libgsf
-        repo_id: updates-archive
-        location: libgsf-1.14.60-1.fc45.x86_64.rpm
-        checksum: sha256:5c8ed3b215b9fdf6d210c69c705e0658f8098e00d784d2fcd428af08a2cdaaa4
-        size: 278598
-        evr: 1.14.60-1.fc45
+        repo_id: updates
+        location: Packages/l/libgsf-1.14.61-2.fc45.x86_64.rpm
+        checksum: sha256:2fd46dc0b75617d671637d570d4f4d3a1eee987854baab61042161a912863c5e
+        size: 283767
+        evr: 1.14.61-2.fc45
       - name: libgudev
         repo_id: fedora
         location: Packages/l/libgudev-238-10.fc45.x86_64.rpm
@@ -4242,41 +4248,41 @@ data:
         size: 50881
         evr: 0.2.5-9.fc45
       - name: mesa-dri-drivers
-        repo_id: updates-archive
-        location: mesa-dri-drivers-26.2.7-1.fc45.x86_64.rpm
-        checksum: sha256:65e2787b78689ec2b2d88542d2355106f50795afdacb3bc975749889acf6238f
-        size: 14530677
-        evr: 26.2.7-1.fc45
+        repo_id: updates
+        location: Packages/m/mesa-dri-drivers-26.2.8-1.fc45.x86_64.rpm
+        checksum: sha256:71de3c5523265a2317875333ed6350733f98e70ae41c86b815d415af36018c35
+        size: 14535379
+        evr: 26.2.8-1.fc45
       - name: mesa-filesystem
-        repo_id: updates-archive
-        location: mesa-filesystem-26.2.7-1.fc45.x86_64.rpm
-        checksum: sha256:b8426c978be557473a3b1da150381b7f4d981a8f321863a16140dc5375a35a5e
-        size: 15386
-        evr: 26.2.7-1.fc45
+        repo_id: updates
+        location: Packages/m/mesa-filesystem-26.2.8-1.fc45.x86_64.rpm
+        checksum: sha256:d2792aa1ec29307025e2907d544dc2b8ee0c693b58e606880f78f224d72a440b
+        size: 15488
+        evr: 26.2.8-1.fc45
       - name: mesa-libEGL
-        repo_id: updates-archive
-        location: mesa-libEGL-26.2.7-1.fc45.x86_64.rpm
-        checksum: sha256:a03a69a954fa86e7caeac20530c94a76eb743f3380d4171e7b6c31a5bc55ee2a
-        size: 150020
-        evr: 26.2.7-1.fc45
+        repo_id: updates
+        location: Packages/m/mesa-libEGL-26.2.8-1.fc45.x86_64.rpm
+        checksum: sha256:316fbc00adb0c273e4fdb561879bb3fae76aece2a9f80fd13b1ebf90845a12bf
+        size: 150163
+        evr: 26.2.8-1.fc45
       - name: mesa-libGL
-        repo_id: updates-archive
-        location: mesa-libGL-26.2.7-1.fc45.x86_64.rpm
-        checksum: sha256:ca2ae8fdf36db645f08d2ba096e0f730ebdff53b0d6b113128f153ebc089c9f5
-        size: 148037
-        evr: 26.2.7-1.fc45
+        repo_id: updates
+        location: Packages/m/mesa-libGL-26.2.8-1.fc45.x86_64.rpm
+        checksum: sha256:f7cb4a1515ff1b92d4027c05fe81cff3d886913244c0f47702353b08b432e19b
+        size: 148064
+        evr: 26.2.8-1.fc45
       - name: mesa-libgbm
-        repo_id: updates-archive
-        location: mesa-libgbm-26.2.7-1.fc45.x86_64.rpm
-        checksum: sha256:4df3cd9776644e2958a18bb725bd0e042e5825c9676be236a3ec9604c12231d0
-        size: 21529
-        evr: 26.2.7-1.fc45
+        repo_id: updates
+        location: Packages/m/mesa-libgbm-26.2.8-1.fc45.x86_64.rpm
+        checksum: sha256:cec32d8140bb538d719fb720a641de81c3d6593f30ef933960fc81c734238adb
+        size: 21635
+        evr: 26.2.8-1.fc45
       - name: mesa-vulkan-drivers
-        repo_id: updates-archive
-        location: mesa-vulkan-drivers-26.2.7-1.fc45.x86_64.rpm
-        checksum: sha256:e644e5d7a4b6a80d38756e27add2b0416232fc794f9b25fafa94749eaac1442a
-        size: 29018593
-        evr: 26.2.7-1.fc45
+        repo_id: updates
+        location: Packages/m/mesa-vulkan-drivers-26.2.8-1.fc45.x86_64.rpm
+        checksum: sha256:355c89da5bab154de52bfab0245c9f529a9b10c3dc08f42d8e64e89f43d128f7
+        size: 29017961
+        evr: 26.2.8-1.fc45
       - name: mkpasswd
         repo_id: fedora
         location: Packages/m/mkpasswd-5.6.6-2.fc45.x86_64.rpm
@@ -4483,10 +4489,10 @@ data:
         evr: 5.6.0-1.fc45
       - name: noctalia-greeter
         repo_id: terra
-        location: noctalia-greeter-0:1.7.1-2.fc45.x86_64.rpm
-        checksum: sha256:717381b83fc7fe9cc997a4cf45d8761026f51659f91e55c9d5ed5511c691c4c6
-        size: 2003016
-        evr: 1.7.1-2.fc45
+        location: noctalia-greeter-0:1.7.2-1.fc45.x86_64.rpm
+        checksum: sha256:af71b249c583f8a8ff60ecea0d1bdf79b9031b1ff555edafc95053501043ab17
+        size: 2004341
+        evr: 1.7.2-1.fc45
       - name: noopenh264
         repo_id: fedora
         location: Packages/n/noopenh264-2.6.0-5.fc45.x86_64.rpm
@@ -5587,10 +5593,10 @@ data:
         evr: 4.7.4-2.fc45
       - name: starship
         repo_id: terra
-        location: starship-0:1.27.0-1.fc45.x86_64.rpm
-        checksum: sha256:c62784dffb095081cf7c6ab9f000a22953b84d0e646fea110279954289136b3b
-        size: 4102363
-        evr: 1.27.0-1.fc45
+        location: starship-0:1.27.0-3.fc45.x86_64.rpm
+        checksum: sha256:87bf225c25517760c26424c132498fb06be4ac552b82a961ce001d37020776cf
+        size: 3930151
+        evr: 1.27.0-3.fc45
       - name: supermin
         repo_id: fedora
         location: Packages/s/supermin-5.3.5-12.fc45.x86_64.rpm
