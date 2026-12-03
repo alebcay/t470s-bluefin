@@ -138,16 +138,16 @@ data:
         evr: 2026260100-5.fc45
       - name: edk2-ovmf
         repo_id: updates
-        location: Packages/e/edk2-ovmf-20261117-1.fc45.noarch.rpm
-        checksum: sha256:010b13ec87be64fff8484e8632cc3139dad92fd7ca1651251fd3709bf1be66f8
-        size: 19597549
-        evr: 20261117-1.fc45
+        location: Packages/e/edk2-ovmf-20261117-3.fc45.noarch.rpm
+        checksum: sha256:fe8ef00bb5782602452e926f83d1febdacd40fffe918fe56c3c5f3b2ac08b1f1
+        size: 19597377
+        evr: 20261117-3.fc45
       - name: edk2-shell-x64
         repo_id: updates
-        location: Packages/e/edk2-shell-x64-20261117-1.fc45.noarch.rpm
-        checksum: sha256:2986f9c94609af9f8a707ba82c6f91c758afb03a5e7937a0bed00bd4a128b0e1
-        size: 336428
-        evr: 20261117-1.fc45
+        location: Packages/e/edk2-shell-x64-20261117-3.fc45.noarch.rpm
+        checksum: sha256:5c3df4def49df70278c287d78cedfb59ecc81e4c050380294e806c039d990f24
+        size: 335949
+        evr: 20261117-3.fc45
       - name: fedora-gpg-keys
         repo_id: fedora
         location: Packages/f/fedora-gpg-keys-45-1.noarch.rpm
@@ -335,11 +335,11 @@ data:
         size: 9154
         evr: 0.12.2-1.fc45
       - name: libwacom-data
-        repo_id: fedora
-        location: Packages/l/libwacom-data-2.19.0-2.fc45.noarch.rpm
-        checksum: sha256:1557380942e10aba02eb789402e6e5d3f6cee98f671c8448b9c80c8b99516481
-        size: 355076
-        evr: 2.19.0-2.fc45
+        repo_id: updates
+        location: Packages/l/libwacom-data-2.20.1-1.fc45.noarch.rpm
+        checksum: sha256:6252693a9a9afbbb5611419055d7d2ce54aa22c9c14cc4dc34ce0abc1b690a78
+        size: 360681
+        evr: 2.20.1-1.fc45
       - name: linux-firmware
         repo_id: updates
         location: Packages/l/linux-firmware-20261124-1.fc45.noarch.rpm
@@ -3984,11 +3984,11 @@ data:
         size: 1267477
         evr: 1.17.0-1.fc45
       - name: libwacom
-        repo_id: fedora
-        location: Packages/l/libwacom-2.19.0-2.fc45.x86_64.rpm
-        checksum: sha256:4c9344f824ad231262a86262e40713eb08f9262bff695181bec553c07c26eb49
-        size: 53391
-        evr: 2.19.0-2.fc45
+        repo_id: updates
+        location: Packages/l/libwacom-2.20.1-1.fc45.x86_64.rpm
+        checksum: sha256:5a88cd92c95338f834d59d48ad0951ac2d11aefd8dfcb85fe3c2b9f01f7423ee
+        size: 53858
+        evr: 2.20.1-1.fc45
       - name: libwayland-client
         repo_id: fedora
         location: Packages/l/libwayland-client-1.26.0-3.fc45.x86_64.rpm
@@ -5454,11 +5454,11 @@ data:
         size: 18236
         evr: 6.1.0-1.fc45
       - name: rpm-sequoia
-        repo_id: fedora
-        location: Packages/r/rpm-sequoia-1.10.3-1.fc45.x86_64.rpm
-        checksum: sha256:71c075e7c88db8ea1abe6e97fa3961abf3382c55b6b337f0d71383691885b20e
-        size: 959569
-        evr: 1.10.3-1.fc45
+        repo_id: updates
+        location: Packages/r/rpm-sequoia-1.10.3-2.fc45.x86_64.rpm
+        checksum: sha256:8b788f94825db6811cc56b55b5d3b123581bbe004aa0c4bc0d0a1886b318e0ae
+        size: 969590
+        evr: 1.10.3-2.fc45
       - name: rtkit
         repo_id: fedora
         location: Packages/r/rtkit-0.14-2.fc45.x86_64.rpm
