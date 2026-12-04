@@ -828,16 +828,16 @@ data:
         evr: 1.17.0-17.fc45
       - name: selinux-policy
         repo_id: updates
-        location: Packages/s/selinux-policy-45.26-1.fc45.noarch.rpm
-        checksum: sha256:4f23dbe6895417ef8745e7f6078b1c0875f572f1fb1002f1d89786aa1ed4b896
-        size: 46661
-        evr: 45.26-1.fc45
+        location: Packages/s/selinux-policy-45.27-1.fc45.noarch.rpm
+        checksum: sha256:0a16d760afc272dca434ebd0403353c63630a98bfe45598cf55f87fb6fa41f66
+        size: 47293
+        evr: 45.27-1.fc45
       - name: selinux-policy-targeted
         repo_id: updates
-        location: Packages/s/selinux-policy-targeted-45.26-1.fc45.noarch.rpm
-        checksum: sha256:65b85bcde392f2df58034a71df9b97a2ab169ac049efa3714d374247e207eb81
-        size: 7164082
-        evr: 45.26-1.fc45
+        location: Packages/s/selinux-policy-targeted-45.27-1.fc45.noarch.rpm
+        checksum: sha256:a503254b209022e77a3a5213f34c00c41d975682f72cbcdcc2cd3ee29e03f9a2
+        size: 7167191
+        evr: 45.27-1.fc45
       - name: setup
         repo_id: fedora
         location: Packages/s/setup-2.15.1-2.fc45.noarch.rpm
@@ -1008,11 +1008,11 @@ data:
         size: 113360
         evr: 2.8.12-2.fc45
       - name: SDL3
-        repo_id: updates-archive
-        location: SDL3-3.4.20-1.fc45.x86_64.rpm
-        checksum: sha256:4a4da41b096277d6ffc988986fb39044970e0c5b2953155b3fd384bc2dafef46
-        size: 1299458
-        evr: 3.4.20-1.fc45
+        repo_id: updates
+        location: Packages/s/SDL3-3.4.22-1.fc45.x86_64.rpm
+        checksum: sha256:f155ab70e68ef2c72dc9a91dc9265b725dc5e28f7eab4767d932988b052843d8
+        size: 1300934
+        evr: 3.4.22-1.fc45
       - name: abseil-cpp
         repo_id: fedora
         location: Packages/a/abseil-cpp-20260526.0-3.fc45.x86_64.rpm
@@ -1566,11 +1566,11 @@ data:
         size: 113129
         evr: 12.1.0-3.fc45
       - name: fontconfig
-        repo_id: fedora
-        location: Packages/f/fontconfig-2.18.3-2.fc45.x86_64.rpm
-        checksum: sha256:d1b8e44920f91a83dd323cfe4bae0dc981c5bd9242b7f4dbf51d068ac7666dc2
-        size: 391618
-        evr: 2.18.3-2.fc45
+        repo_id: updates
+        location: Packages/f/fontconfig-2.18.4-1.fc45.x86_64.rpm
+        checksum: sha256:605bb483eff96c803b5cd16433d1def59e907889caa58026e2ee7dc3f5470a46
+        size: 394428
+        evr: 2.18.4-1.fc45
       - name: fprintd-clients
         repo_id: copr:copr.fedorainfracloud.org:sneexy:python-validity
         location: Packages/f/fprintd-clients-1.94.5-1.fc45.x86_64.rpm
@@ -1920,11 +1920,11 @@ data:
         size: 323115
         evr: 2.18.1-2.fc45
       - name: gpgme
-        repo_id: fedora
-        location: Packages/g/gpgme-2.0.1-6.fc45.x86_64.rpm
-        checksum: sha256:2fa340021d0ad68a4081fa74477364ea7ea4a2617d4000a48002cb6cd72fe3ee
-        size: 237867
-        evr: 2.0.1-6.fc45
+        repo_id: updates
+        location: Packages/g/gpgme-2.3.1-1.fc45.x86_64.rpm
+        checksum: sha256:f4498ffa36decdb27f703b20ce5436a2ee4e3b2994f3bce47de9b39bf903e407
+        size: 239473
+        evr: 2.3.1-1.fc45
       - name: gpgmepp
         repo_id: fedora
         location: Packages/g/gpgmepp-2.0.0-2.fc45.x86_64.rpm
@@ -3636,11 +3636,11 @@ data:
         size: 6290292
         evr: 16.2.1-3.fc45
       - name: libstemmer
-        repo_id: fedora
-        location: Packages/l/libstemmer-3.1.1-2.fc45.x86_64.rpm
-        checksum: sha256:f779c6fe472fc19505c402353fd04422e75b4ff88431aad0811f88d519b08947
-        size: 157548
-        evr: 3.1.1-2.fc45
+        repo_id: updates
+        location: Packages/l/libstemmer-3.2.1-1.fc45.x86_64.rpm
+        checksum: sha256:6ec2b02a3a11c352e27102b1d89cc7fa7b818b8f056a756d1366fe877437076c
+        size: 149777
+        evr: 3.2.1-1.fc45
       - name: libswresample-free
         repo_id: updates-archive
         location: libswresample-free-9.0.2-4.fc45.x86_64.rpm
@@ -4585,16 +4585,16 @@ data:
         evr: 6.9.10-5.fc45
       - name: oo7-daemon
         repo_id: updates
-        location: Packages/o/oo7-daemon-0.7.3-3.fc45.x86_64.rpm
-        checksum: sha256:f6c8f53989d26116eff20f3d498123dcb0c8f502de00d47ef280b5a79df41287
-        size: 2067920
-        evr: 0.7.3-3.fc45
+        location: Packages/o/oo7-daemon-0.7.3-4.fc45.x86_64.rpm
+        checksum: sha256:20dc5d8099344cf5be05e14b1c387c8d7f5c8a1be434b2d0fad6480df2f66f37
+        size: 2067038
+        evr: 0.7.3-4.fc45
       - name: oo7-portal
         repo_id: updates
-        location: Packages/o/oo7-portal-0.7.3-3.fc45.x86_64.rpm
-        checksum: sha256:e7cd6cad3c40b333d31ee865ac72ac7285dcce1be449a1e5932c6cbef0e1a1a4
-        size: 1392985
-        evr: 0.7.3-3.fc45
+        location: Packages/o/oo7-portal-0.7.3-4.fc45.x86_64.rpm
+        checksum: sha256:ebe148dd94515cb5590d706ba6d82a9485e53d14cb0f8352ef1ac94f476860a8
+        size: 1390583
+        evr: 0.7.3-4.fc45
       - name: openapv-libs
         repo_id: updates-archive
         location: openapv-libs-1.1.3.0-1.fc45.x86_64.rpm
