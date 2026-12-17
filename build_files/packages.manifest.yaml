@@ -59,38 +59,38 @@ data:
         size: 783633
         evr: 51.0-1.fc45
       - name: amd-gpu-firmware
-        repo_id: updates
-        location: Packages/a/amd-gpu-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: amd-gpu-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:831595938479554109ebe413be62a175b71a4aa5d5dd22dcc438db26800197b1
         size: 30979867
         evr: 20261124-1.fc45
       - name: amd-ucode-firmware
-        repo_id: updates
-        location: Packages/a/amd-ucode-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: amd-ucode-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:e5a404b6c658cfa6629e5c218d41d270d6c279b42ffa697f2f269975648c2bd9
         size: 776421
         evr: 20261124-1.fc45
       - name: atheros-firmware
-        repo_id: updates
-        location: Packages/a/atheros-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: atheros-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:be0c1a6c944949564c3adf6917723a9c81303bb78ebf01c9fb7981250c018f74
         size: 51636261
         evr: 20261124-1.fc45
       - name: brcmfmac-firmware
-        repo_id: updates
-        location: Packages/b/brcmfmac-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: brcmfmac-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:a2c7512338eca82546f266cb621f1ec1ca2e412afa30fcec98c0332f593ff801
         size: 10046221
         evr: 20261124-1.fc45
       - name: ca-certificates
-        repo_id: updates
-        location: Packages/c/ca-certificates-2026.2.94_v10.0.405-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: ca-certificates-2026.2.94_v10.0.405-1.fc45.noarch.rpm
         checksum: sha256:3f1dc0c15b3549ad8da856264a9343505b65e0d2bd2cdf66ebe391ca0c2d4b66
         size: 976999
         evr: 2026.2.94_v10.0.405-1.fc45
       - name: cirrus-audio-firmware
-        repo_id: updates
-        location: Packages/c/cirrus-audio-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: cirrus-audio-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:4aa5c7fd9375a251b9ffcabea9c8810fa878c14494fa5c61ec9dccefea330508
         size: 3579651
         evr: 20261124-1.fc45
@@ -113,14 +113,14 @@ data:
         size: 135715
         evr: 20260713-2.gitc42da77.fc45
       - name: cups-filesystem
-        repo_id: updates
-        location: Packages/c/cups-filesystem-2.4.20-1.fc45.noarch.rpm
-        checksum: sha256:d1e75b4be800b823fa4f9079001a7b53c4b51003394d8e58d29b910ddc53e395
-        size: 11327
-        evr: 1:2.4.20-1.fc45
+        repo_id: updates-archive
+        location: cups-filesystem-2.4.21-2.fc45.noarch.rpm
+        checksum: sha256:a3fd2a1eca1b64994aea27a3cc71c2e9e0ae188f04cd342dfce372764b12022c
+        size: 11281
+        evr: 1:2.4.21-2.fc45
       - name: dbus-common
-        repo_id: updates
-        location: Packages/d/dbus-common-1.16.6-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: dbus-common-1.16.6-1.fc45.noarch.rpm
         checksum: sha256:7f9bb7281dc5b77de499e6daca94fdf85f12dfdd28654a3d6e8c91e2eef2e1f5
         size: 15005
         evr: 1:1.16.6-1.fc45
@@ -137,14 +137,14 @@ data:
         size: 16675
         evr: 2026260100-5.fc45
       - name: edk2-ovmf
-        repo_id: updates
-        location: Packages/e/edk2-ovmf-20261117-3.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: edk2-ovmf-20261117-3.fc45.noarch.rpm
         checksum: sha256:fe8ef00bb5782602452e926f83d1febdacd40fffe918fe56c3c5f3b2ac08b1f1
         size: 19597377
         evr: 20261117-3.fc45
       - name: edk2-shell-x64
-        repo_id: updates
-        location: Packages/e/edk2-shell-x64-20261117-3.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: edk2-shell-x64-20261117-3.fc45.noarch.rpm
         checksum: sha256:5c3df4def49df70278c287d78cedfb59ecc81e4c050380294e806c039d990f24
         size: 335949
         evr: 20261117-3.fc45
@@ -263,8 +263,8 @@ data:
         size: 67424
         evr: 0.18-6.fc45
       - name: hwdata
-        repo_id: updates
-        location: Packages/h/hwdata-0.414-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: hwdata-0.414-1.fc45.noarch.rpm
         checksum: sha256:c6f49c39e805895e9fcdb00f6f25848c7e671c72eb4d92be5dfcfeeec3c9acc4
         size: 1810273
         evr: 0.414-1.fc45
@@ -275,26 +275,26 @@ data:
         size: 202939
         evr: 2026f-1.fc45
       - name: intel-audio-firmware
-        repo_id: updates
-        location: Packages/i/intel-audio-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: intel-audio-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:0ab881743eb3806ff6ed8d82800aadbaba6021c8a0861d3475c799e075f576c5
         size: 3729961
         evr: 20261124-1.fc45
       - name: intel-gpu-firmware
-        repo_id: updates
-        location: Packages/i/intel-gpu-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: intel-gpu-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:aff2c78dc3634d583e61e089fc1b35593f281569949364c9494db76dcad0b30c
         size: 14647819
         evr: 20261124-1.fc45
       - name: intel-npu-firmware
-        repo_id: updates
-        location: Packages/i/intel-npu-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: intel-npu-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:25dd2daf5f79e918514fe8ee5ba77ed4418edd3068797aacc7a2d30b532cefee
         size: 1247043
         evr: 20261124-1.fc45
       - name: ipxe-roms-qemu
-        repo_id: updates
-        location: Packages/i/ipxe-roms-qemu-2.0.0^20260614git13a83f4-6.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: ipxe-roms-qemu-2.0.0^20260614git13a83f4-6.fc45.noarch.rpm
         checksum: sha256:15625d69a63ef4b345d4b446f50536422a211d9e01fd7ad0bab449e3223ad92a
         size: 1923546
         evr: 1:2.0.0^20260614git13a83f4-6.fc45
@@ -335,20 +335,20 @@ data:
         size: 9154
         evr: 0.12.2-1.fc45
       - name: libwacom-data
-        repo_id: updates
-        location: Packages/l/libwacom-data-2.20.1-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: libwacom-data-2.20.1-1.fc45.noarch.rpm
         checksum: sha256:6252693a9a9afbbb5611419055d7d2ce54aa22c9c14cc4dc34ce0abc1b690a78
         size: 360681
         evr: 2.20.1-1.fc45
       - name: linux-firmware
-        repo_id: updates
-        location: Packages/l/linux-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: linux-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:d4b6add9ba365a94c89b7740e1f268634fe3c1d8729f9e8fb4a2c5d69fa079d7
         size: 37308355
         evr: 20261124-1.fc45
       - name: linux-firmware-whence
-        repo_id: updates
-        location: Packages/l/linux-firmware-whence-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: linux-firmware-whence-20261124-1.fc45.noarch.rpm
         checksum: sha256:763b798792f6b91d997415f4c661c0bd491505ad301958ba53b896d4e3ae5507
         size: 84956
         evr: 20261124-1.fc45
@@ -359,8 +359,8 @@ data:
         size: 20677
         evr: 3.3-9.fc45
       - name: mt7xxx-firmware
-        repo_id: updates
-        location: Packages/m/mt7xxx-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: mt7xxx-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:043b92a4abc98b2d2fcdfed699d2b2ea87546682ad6cfdb73e6d5a6ac4f780fd
         size: 32063423
         evr: 20261124-1.fc45
@@ -389,14 +389,14 @@ data:
         size: 21833
         evr: 1:1.1.6-4.fc45
       - name: nvidia-gpu-firmware
-        repo_id: updates
-        location: Packages/n/nvidia-gpu-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: nvidia-gpu-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:e42e2b1dd554aaf6762de061e506c6a6b054af935a8015cbb988685e6e08a5d2
         size: 104085543
         evr: 20261124-1.fc45
       - name: nxpwireless-firmware
-        repo_id: updates
-        location: Packages/n/nxpwireless-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: nxpwireless-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:dd0db151f736efbdde0b0e0c87a48ccaad45e4664b76d29279d510cad308519b
         size: 2248137
         evr: 20261124-1.fc45
@@ -419,8 +419,8 @@ data:
         size: 503689
         evr: 20251212-2.fc45
       - name: passt-selinux
-        repo_id: updates
-        location: Packages/p/passt-selinux-0^20261204.ga39d958-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: passt-selinux-0^20261204.ga39d958-1.fc45.noarch.rpm
         checksum: sha256:27a3364703d54e44e613bbdcf9e8a76787b5edd3cdfabc995be04a8cf86b8a77
         size: 31290
         evr: 0^20261204.ga39d958-1.fc45
@@ -623,11 +623,11 @@ data:
         size: 14012
         evr: 0.61.000-527.fc45
       - name: perl-libnet
-        repo_id: updates
-        location: Packages/p/perl-libnet-3.17-1.fc45.noarch.rpm
-        checksum: sha256:ffeeede0bb8b5c95ca167fa1da84b7958ec37e7edd8dc703c1a14306346ed164
-        size: 133037
-        evr: 3.17-1.fc45
+        repo_id: updates-archive
+        location: perl-libnet-3.18-1.fc45.noarch.rpm
+        checksum: sha256:00e13d3c809a1900895dfe6ac909bad701172abaa2303509d17793dfa874a194
+        size: 133825
+        evr: 3.18-1.fc45
       - name: perl-locale
         repo_id: fedora
         location: Packages/p/perl-locale-1.13-527.fc45.noarch.rpm
@@ -696,10 +696,10 @@ data:
         evr: 26.1.2-5.fc45
       - name: python-unversioned-command
         repo_id: updates-archive
-        location: python-unversioned-command-3.15.2-1.fc45.noarch.rpm
-        checksum: sha256:caf50dd1ff016862690a1271180efa03f20d776e09f0217db589e6ec6c32ebb7
-        size: 10224
-        evr: 3.15.2-1.fc45
+        location: python-unversioned-command-3.15.3-1.fc45.noarch.rpm
+        checksum: sha256:bfcff7a1bb42c7012aaf48426a43a5744635341b35ce339250559ffe6b6bf52f
+        size: 10426
+        evr: 3.15.3-1.fc45
       - name: python3-argcomplete
         repo_id: fedora
         location: Packages/p/python3-argcomplete-3.6.3-7.fc45.noarch.rpm
@@ -779,8 +779,8 @@ data:
         size: 168823
         evr: 0.15-2.fc45
       - name: qcom-wwan-firmware
-        repo_id: updates
-        location: Packages/q/qcom-wwan-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: qcom-wwan-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:7fbdcb081dd79104c5542704142a3b34baa792757d87c3d639c4f2bb5a2f432e
         size: 780489
         evr: 20261124-1.fc45
@@ -797,47 +797,47 @@ data:
         size: 17918
         evr: 64.0-3.fc45
       - name: realtek-firmware
-        repo_id: updates
-        location: Packages/r/realtek-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: realtek-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:d0a3b96a5d32d829f7314571bda035ebb9f074ecc7de20d55f4f73d4c869dee2
         size: 7783796
         evr: 20261124-1.fc45
       - name: redhat-systemd-presets
-        repo_id: updates
-        location: Packages/r/redhat-systemd-presets-102-4.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: redhat-systemd-presets-102-4.fc45.noarch.rpm
         checksum: sha256:3510fd0345a49bc0ad7945801ba639c5292d388e2fd40a3aabefcee172fdd03e
         size: 8782
         evr: 102-4.fc45
       - name: redhat-systemd-presets-common
-        repo_id: updates
-        location: Packages/r/redhat-systemd-presets-common-102-4.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: redhat-systemd-presets-common-102-4.fc45.noarch.rpm
         checksum: sha256:db9facc5cbbb16b66832cc2b9883d8a0b0c96bab5e440e07b651b40c9b4e9c0d
         size: 13584
         evr: 102-4.fc45
       - name: seabios-bin
-        repo_id: updates
-        location: Packages/s/seabios-bin-1.17.0-17.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: seabios-bin-1.17.0-17.fc45.noarch.rpm
         checksum: sha256:9b7d56d635fce79cd6fe0a8878eaf451b3bb66d16566b0a452360cf1e88e9978
         size: 138752
         evr: 1.17.0-17.fc45
       - name: seavgabios-bin
-        repo_id: updates
-        location: Packages/s/seavgabios-bin-1.17.0-17.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: seavgabios-bin-1.17.0-17.fc45.noarch.rpm
         checksum: sha256:7d98e4bd4b1c007c712fbde3e3fad4f8bd5eae03f80165b40a4bd9b69a9a2948
         size: 53636
         evr: 1.17.0-17.fc45
       - name: selinux-policy
-        repo_id: updates
-        location: Packages/s/selinux-policy-45.28-1.fc45.noarch.rpm
-        checksum: sha256:41989110b9284146e4b2ecedd0ce7f005abae7d4efeabe2aaa560a17149f69c5
-        size: 47849
-        evr: 45.28-1.fc45
+        repo_id: updates-archive
+        location: selinux-policy-45.33-1.fc45.noarch.rpm
+        checksum: sha256:1b8c4e89c7294e90a15f726d0c7ff544aebc0a104fe1f3a425888610853e7974
+        size: 49267
+        evr: 45.33-1.fc45
       - name: selinux-policy-targeted
-        repo_id: updates
-        location: Packages/s/selinux-policy-targeted-45.28-1.fc45.noarch.rpm
-        checksum: sha256:a511442f97a601c1cfee5f3904f75c5d93c770ca316c0ef36d3cd0eef2a820e7
-        size: 7167922
-        evr: 45.28-1.fc45
+        repo_id: updates-archive
+        location: selinux-policy-targeted-45.33-1.fc45.noarch.rpm
+        checksum: sha256:26e463d45365ab3d18025d38532309bb36eebe3904276c260bad9a43ce83abcc
+        size: 7166760
+        evr: 45.33-1.fc45
       - name: setup
         repo_id: fedora
         location: Packages/s/setup-2.15.1-2.fc45.noarch.rpm
@@ -875,26 +875,26 @@ data:
         size: 614027
         evr: 6.04-0.38.fc45
       - name: tiwilink-firmware
-        repo_id: updates
-        location: Packages/t/tiwilink-firmware-20261124-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: tiwilink-firmware-20261124-1.fc45.noarch.rpm
         checksum: sha256:4597aa73f9a91b1e85af0271e39923a7ce77a536ffff1d713946d0a765a5a9f8
         size: 4855549
         evr: 20261124-1.fc45
       - name: tlp
-        repo_id: updates
-        location: Packages/t/tlp-1.11.0-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: tlp-1.11.0-1.fc45.noarch.rpm
         checksum: sha256:fdeb6ea427f2480e999c7e90b7a4273c2480ca70c5bb3e3f210dad91cbba674c
         size: 156674
         evr: 1.11.0-1.fc45
       - name: tlp-pd
-        repo_id: updates
-        location: Packages/t/tlp-pd-1.11.0-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: tlp-pd-1.11.0-1.fc45.noarch.rpm
         checksum: sha256:cd666e43fc1e4f038ce75411d1a17cda4c68ce3c2e8bb0049ba2b6f87ae9988c
         size: 29658
         evr: 1.11.0-1.fc45
       - name: tlp-rdw
-        repo_id: updates
-        location: Packages/t/tlp-rdw-1.11.0-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: tlp-rdw-1.11.0-1.fc45.noarch.rpm
         checksum: sha256:28264406099b597ada0af12944e0b548482f181080088dcf8977d1414f259443
         size: 14808
         evr: 1.11.0-1.fc45
@@ -923,8 +923,8 @@ data:
         size: 58986
         evr: 20200910-29.fc45
       - name: vim-data
-        repo_id: updates
-        location: Packages/v/vim-data-9.2.1514-1.fc45.noarch.rpm
+        repo_id: updates-archive
+        location: vim-data-9.2.1514-1.fc45.noarch.rpm
         checksum: sha256:79dd179f1d4cf656fd86d5afeac4904c7971758382ced0724a7aa7e193c5e4b3
         size: 18072
         evr: 2:9.2.1514-1.fc45
@@ -1008,8 +1008,8 @@ data:
         size: 113360
         evr: 2.8.12-2.fc45
       - name: SDL3
-        repo_id: updates
-        location: Packages/s/SDL3-3.4.22-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: SDL3-3.4.22-1.fc45.x86_64.rpm
         checksum: sha256:f155ab70e68ef2c72dc9a91dc9265b725dc5e28f7eab4767d932988b052843d8
         size: 1300934
         evr: 3.4.22-1.fc45
@@ -1050,20 +1050,20 @@ data:
         size: 41971
         evr: 1.0.3^20160216git5e9be27-6.fc45
       - name: at-spi2-atk
-        repo_id: updates
-        location: Packages/a/at-spi2-atk-2.62.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: at-spi2-atk-2.62.2-1.fc45.x86_64.rpm
         checksum: sha256:450a455228f5ca340ee3e2eff9fa5b13e9ffc17aa3a3fa7a2ece9093f0da87ec
         size: 92134
         evr: 2.62.2-1.fc45
       - name: at-spi2-core
-        repo_id: updates
-        location: Packages/a/at-spi2-core-2.62.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: at-spi2-core-2.62.2-1.fc45.x86_64.rpm
         checksum: sha256:5660978528875c2300befc61613ebb0ba78f7db8bc312c363d0e2354d5cb2f5c
         size: 411452
         evr: 2.62.2-1.fc45
       - name: atk
-        repo_id: updates
-        location: Packages/a/atk-2.62.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: atk-2.62.2-1.fc45.x86_64.rpm
         checksum: sha256:9bf24239c80d74dc9bc1f7ef0247adad71b5af06a4f7a59e7713a8f11f0ac121
         size: 84977
         evr: 2.62.2-1.fc45
@@ -1080,8 +1080,8 @@ data:
         size: 66627
         evr: 2.6.0-2.fc45
       - name: audit-libs
-        repo_id: updates
-        location: Packages/a/audit-libs-4.2.2-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: audit-libs-4.2.2-2.fc45.x86_64.rpm
         checksum: sha256:31124625957253a36ca4133a824179f2e48bf28b864c22889f65d24775ecb1c8
         size: 152225
         evr: 4.2.2-2.fc45
@@ -1206,14 +1206,14 @@ data:
         size: 391288
         evr: 3.11-2.fc45
       - name: clevis
-        repo_id: updates
-        location: Packages/c/clevis-25-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: clevis-25-1.fc45.x86_64.rpm
         checksum: sha256:2daad8491bd748a93fed815ffa93fd3f2b01f58fb6fb81bd96beff6aa3efa043
         size: 61137
         evr: 25-1.fc45
       - name: clevis-luks
-        repo_id: updates
-        location: Packages/c/clevis-luks-25-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: clevis-luks-25-1.fc45.x86_64.rpm
         checksum: sha256:9891559ab70562b5887e0e33fc213e1c834bf2a61fed9d01f7a54ebfe7ca2ba8
         size: 36780
         evr: 25-1.fc45
@@ -1272,26 +1272,26 @@ data:
         size: 3824747
         evr: 2.10.3-2.fc45
       - name: cryptsetup
-        repo_id: updates
-        location: Packages/c/cryptsetup-2.8.9-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: cryptsetup-2.8.9-1.fc45.x86_64.rpm
         checksum: sha256:75efd8a3fa11d4f1cf6a85a97517c99b7ab41bac90ff42a7a5b8b26e65e59c28
         size: 375089
         evr: 2.8.9-1.fc45
       - name: cryptsetup-libs
-        repo_id: updates
-        location: Packages/c/cryptsetup-libs-2.8.9-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: cryptsetup-libs-2.8.9-1.fc45.x86_64.rpm
         checksum: sha256:0856802e60efccece1580c9423823087b68cd74870e520d0d72c036b2fd3ef2a
         size: 663200
         evr: 2.8.9-1.fc45
       - name: cups-libs
-        repo_id: updates
-        location: Packages/c/cups-libs-2.4.20-1.fc45.x86_64.rpm
-        checksum: sha256:5604255b9dcd46401f08b56a86517c9d58795e04f3485723da9f791f4bda379e
-        size: 276842
-        evr: 1:2.4.20-1.fc45
+        repo_id: updates-archive
+        location: cups-libs-2.4.21-2.fc45.x86_64.rpm
+        checksum: sha256:016403779b83e0e759136fa25dfd66c6810cd67b3c86a6f97b1a653f346e91fa
+        size: 278366
+        evr: 1:2.4.21-2.fc45
       - name: curl
-        repo_id: updates
-        location: Packages/c/curl-8.21.0-13.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: curl-8.21.0-13.fc45.x86_64.rpm
         checksum: sha256:4583d16fc61b629ac10a2686088c43c91b3c30fad0ac3f4252611bd8092c4498
         size: 251485
         evr: 8.21.0-13.fc45
@@ -1308,14 +1308,14 @@ data:
         size: 837409
         evr: 2.1.28-37.fc45
       - name: daxctl-libs
-        repo_id: fedora
-        location: Packages/d/daxctl-libs-85-2.fc45.x86_64.rpm
-        checksum: sha256:aca3bb35bb3a469d33d70fc91d113b876a664db5cd9c088d5bb7064bf6724e31
-        size: 43531
-        evr: 85-2.fc45
+        repo_id: updates-archive
+        location: daxctl-libs-86-1.fc45.x86_64.rpm
+        checksum: sha256:90c57a7e28ede998d348661734aa395738b6b4824bca0a57612aeed3ae9ce681
+        size: 44274
+        evr: 86-1.fc45
       - name: dbus
-        repo_id: updates
-        location: Packages/d/dbus-1.16.6-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: dbus-1.16.6-1.fc45.x86_64.rpm
         checksum: sha256:16a4d38aba9a564080ee407a4a52cdaedaa76532f3cb034fb48a1b98db5ff432
         size: 8137
         evr: 1:1.16.6-1.fc45
@@ -1326,8 +1326,8 @@ data:
         size: 183342
         evr: 37-9.fc45
       - name: dbus-libs
-        repo_id: updates
-        location: Packages/d/dbus-libs-1.16.6-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: dbus-libs-1.16.6-1.fc45.x86_64.rpm
         checksum: sha256:7c3b79556875940742264e975ad946909a475560f69ac22f6579ea09f1a85486
         size: 159997
         evr: 1:1.16.6-1.fc45
@@ -1398,8 +1398,8 @@ data:
         size: 104419
         evr: 1:3.7-2.fc45
       - name: dnsmasq
-        repo_id: updates
-        location: Packages/d/dnsmasq-2.93-4.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: dnsmasq-2.93-4.fc45.x86_64.rpm
         checksum: sha256:08a1c17146e03bc5d9dfa04513565a887718f5937f07c92af7a851e70355f02c
         size: 400193
         evr: 2.93-4.fc45
@@ -1476,8 +1476,8 @@ data:
         size: 625213
         evr: 2.6.4-10.fc45
       - name: exfatprogs
-        repo_id: updates
-        location: Packages/e/exfatprogs-1.4.5-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: exfatprogs-1.4.5-1.fc45.x86_64.rpm
         checksum: sha256:3a8f2199c74ebd25ca69da8467e50c51a24d7f712f7a4eba04c5dfa55fe498a4
         size: 157138
         evr: 1.4.5-1.fc45
@@ -1494,8 +1494,8 @@ data:
         size: 961165
         evr: 0.28.9-1.fc45
       - name: expat
-        repo_id: updates
-        location: Packages/e/expat-2.11.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: expat-2.11.0-1.fc45.x86_64.rpm
         checksum: sha256:888a75230fa9e994ea189cf24162a9158f1f717a68e19b33412f59333711ae36
         size: 149197
         evr: 2.11.0-1.fc45
@@ -1566,8 +1566,8 @@ data:
         size: 113129
         evr: 12.1.0-3.fc45
       - name: fontconfig
-        repo_id: updates
-        location: Packages/f/fontconfig-2.18.4-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: fontconfig-2.18.4-1.fc45.x86_64.rpm
         checksum: sha256:605bb483eff96c803b5cd16433d1def59e907889caa58026e2ee7dc3f5470a46
         size: 394428
         evr: 2.18.4-1.fc45
@@ -1698,23 +1698,23 @@ data:
         size: 153354
         evr: 2.8.2-2.fc45
       - name: gettext-envsubst
-        repo_id: updates
-        location: Packages/g/gettext-envsubst-1.0-5.fc45.x86_64.rpm
-        checksum: sha256:e32295d21765c50300904c9041cb27839da47c7cd77c3e36c34f550dfabda506
-        size: 39482
-        evr: 1.0-5.fc45
+        repo_id: updates-archive
+        location: gettext-envsubst-1.0-6.fc45.x86_64.rpm
+        checksum: sha256:f424398e142fa05dd0767442caff32e30b4f536224614893bc336650e743f72c
+        size: 39692
+        evr: 1.0-6.fc45
       - name: gettext-libs
-        repo_id: updates
-        location: Packages/g/gettext-libs-1.0-5.fc45.x86_64.rpm
-        checksum: sha256:50aa8cbaad518cc782fcc0a8a3b8a291c7da32a52538c2ea6b2f696131769553
-        size: 848647
-        evr: 1.0-5.fc45
+        repo_id: updates-archive
+        location: gettext-libs-1.0-6.fc45.x86_64.rpm
+        checksum: sha256:072974d985083e75c9a62d61728378b149c4be21968e175e88c9a1b04f1e63bb
+        size: 849396
+        evr: 1.0-6.fc45
       - name: gettext-runtime
-        repo_id: updates
-        location: Packages/g/gettext-runtime-1.0-5.fc45.x86_64.rpm
-        checksum: sha256:39540a5315817b59de76b9035137786cf93e86c0f59a81a6ae77b01dfc75a49e
-        size: 183703
-        evr: 1.0-5.fc45
+        repo_id: updates-archive
+        location: gettext-runtime-1.0-6.fc45.x86_64.rpm
+        checksum: sha256:ac56dd49d1a69dfda9641f061ffaba63d4af309de0bd6fa90a49096a05d7d9c2
+        size: 184073
+        evr: 1.0-6.fc45
       - name: ghostty
         repo_id: terra
         location: ghostty-0:1.3.1-3.fc45.x86_64.rpm
@@ -1740,41 +1740,41 @@ data:
         size: 220086
         evr: 2.90.1-1.fc45
       - name: glib2
-        repo_id: updates
-        location: Packages/g/glib2-2.90.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: glib2-2.90.2-1.fc45.x86_64.rpm
         checksum: sha256:64c28b13cb2770808dc48de4843cbf782ad46b7b49c657555681c090ef0a537b
         size: 3366148
         evr: 2.90.2-1.fc45
       - name: glibc
         repo_id: updates-archive
-        location: glibc-2.44-2.fc45.x86_64.rpm
-        checksum: sha256:8d6ec366a92f423acdc112c722b6ee9f81723fbcc6d60615401a09ec7fd0b007
-        size: 2581371
-        evr: 2.44-2.fc45
+        location: glibc-2.44-3.fc45.x86_64.rpm
+        checksum: sha256:3697d887f28f2b33099ca22b59191d9e6f630cc0fc8e784be7d68f9493e02162
+        size: 2593026
+        evr: 2.44-3.fc45
       - name: glibc-common
         repo_id: updates-archive
-        location: glibc-common-2.44-2.fc45.x86_64.rpm
-        checksum: sha256:df314456af481691c0212028dfd000a51a8ee9c51a3ef2fc4e67d136ec457e5c
-        size: 426498
-        evr: 2.44-2.fc45
+        location: glibc-common-2.44-3.fc45.x86_64.rpm
+        checksum: sha256:f3d37a4c3ca3f85fd474765b2e175222e03115f99fc8dbc44a542546756903f0
+        size: 430544
+        evr: 2.44-3.fc45
       - name: glibc-devel
         repo_id: updates-archive
-        location: glibc-devel-2.44-2.fc45.x86_64.rpm
-        checksum: sha256:6be4a896d3b9ff68884de273758d0ee66a0c5bf46677fbac2d7f5945bc8db203
-        size: 674581
-        evr: 2.44-2.fc45
+        location: glibc-devel-2.44-3.fc45.x86_64.rpm
+        checksum: sha256:e716f8dbce9027cfca2ba49b84554d675a1b55c3415911333ef5f8a7f4544476
+        size: 680565
+        evr: 2.44-3.fc45
       - name: glibc-gconv-extra
         repo_id: updates-archive
-        location: glibc-gconv-extra-2.44-2.fc45.x86_64.rpm
-        checksum: sha256:7e9fac7dd85d15f70486c0f69d2df01df5d8ae065a2f1079fd5f40eee908e714
-        size: 1782014
-        evr: 2.44-2.fc45
+        location: glibc-gconv-extra-2.44-3.fc45.x86_64.rpm
+        checksum: sha256:8ec43d447de26dffc236a917810e8305f8a9b41b18189074c7e48a21d791223b
+        size: 1785967
+        evr: 2.44-3.fc45
       - name: glibc-minimal-langpack
         repo_id: updates-archive
-        location: glibc-minimal-langpack-2.44-2.fc45.x86_64.rpm
-        checksum: sha256:a33df1c38aeaec9a07a16e3a762f77242086c8ecb8c17b493d4a83f8c2c481c2
-        size: 127109
-        evr: 2.44-2.fc45
+        location: glibc-minimal-langpack-2.44-3.fc45.x86_64.rpm
+        checksum: sha256:0a3ab10125341e5cf192c24397bdbe1954d32b656da06d302f4b14a014022030
+        size: 131261
+        evr: 2.44-3.fc45
       - name: glibmm2.4
         repo_id: fedora
         location: Packages/g/glibmm2.4-2.66.10-1.fc45.x86_64.rpm
@@ -1890,20 +1890,20 @@ data:
         size: 180287
         evr: 2.4.9-18.fc45
       - name: gnutls
-        repo_id: updates
-        location: Packages/g/gnutls-3.8.14-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: gnutls-3.8.14-1.fc45.x86_64.rpm
         checksum: sha256:867a08c43e07eb13e00e9b402965d2e3cb7acb994377037531342e5597374ee0
         size: 1507155
         evr: 3.8.14-1.fc45
       - name: gnutls-dane
-        repo_id: updates
-        location: Packages/g/gnutls-dane-3.8.14-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: gnutls-dane-3.8.14-1.fc45.x86_64.rpm
         checksum: sha256:fccda8b809182c7aa6d7f004426b5f0b0b395e11900cc109ae8b7788a3f1d0d5
         size: 56740
         evr: 3.8.14-1.fc45
       - name: gnutls-utils
-        repo_id: updates
-        location: Packages/g/gnutls-utils-3.8.14-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: gnutls-utils-3.8.14-1.fc45.x86_64.rpm
         checksum: sha256:ac89f303ba6554ce3a8ee4c484e8c10e81cb02a26fd5d43b619d35fca957b882
         size: 321047
         evr: 3.8.14-1.fc45
@@ -1920,8 +1920,8 @@ data:
         size: 323115
         evr: 2.18.1-2.fc45
       - name: gpgme
-        repo_id: updates
-        location: Packages/g/gpgme-2.3.1-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: gpgme-2.3.1-1.fc45.x86_64.rpm
         checksum: sha256:f4498ffa36decdb27f703b20ce5436a2ee4e3b2994f3bce47de9b39bf903e407
         size: 239473
         evr: 2.3.1-1.fc45
@@ -2034,8 +2034,8 @@ data:
         size: 2474070
         evr: 1.28.9-1.fc45
       - name: gstreamer1-plugins-good
-        repo_id: updates
-        location: Packages/g/gstreamer1-plugins-good-1.28.9-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: gstreamer1-plugins-good-1.28.9-2.fc45.x86_64.rpm
         checksum: sha256:8bb559fb2976f97aacbe9666022893f6259ff949ba42113b232c3c50b86e24dd
         size: 2636376
         evr: 1.28.9-2.fc45
@@ -2046,8 +2046,8 @@ data:
         size: 75216
         evr: 0.10.1-2.fc45
       - name: gtk-update-icon-cache
-        repo_id: updates
-        location: Packages/g/gtk-update-icon-cache-3.24.52-7.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: gtk-update-icon-cache-3.24.52-7.fc45.x86_64.rpm
         checksum: sha256:ff721d02b01c00736b28b2b59be8642d8bc699347007e821a508db72d5054cec
         size: 35247
         evr: 3.24.52-7.fc45
@@ -2058,14 +2058,14 @@ data:
         size: 43653
         evr: 1.5.0-6.fc45
       - name: gtk3
-        repo_id: updates
-        location: Packages/g/gtk3-3.24.52-7.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: gtk3-3.24.52-7.fc45.x86_64.rpm
         checksum: sha256:f1f74495245952eee637c9eb37a8070bf3109daa6125b765882ad5f6359aa1cc
         size: 6360061
         evr: 3.24.52-7.fc45
       - name: gtk4
-        repo_id: updates
-        location: Packages/g/gtk4-4.24.2-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: gtk4-4.24.2-2.fc45.x86_64.rpm
         checksum: sha256:e832f265ab673111757158a73e75cd27edecd03ce7ba899df02f19802c37f0c4
         size: 7252330
         evr: 4.24.2-2.fc45
@@ -2089,10 +2089,10 @@ data:
         evr: 4.8.4-13.fc45
       - name: guestfs-tools
         repo_id: updates-archive
-        location: guestfs-tools-1.57.5-1.fc45.x86_64.rpm
-        checksum: sha256:4b8bfde8771fdc64d636fabbdf15201cd27e128fd3fec473efbcb9d42802a044
-        size: 4931047
-        evr: 1.57.5-1.fc45
+        location: guestfs-tools-1.57.7-1.fc45.x86_64.rpm
+        checksum: sha256:462e0772999817e2ce6bcc0dfc7735bdb7367bde9377611f9449415b14c1a09c
+        size: 4940186
+        evr: 1.57.7-1.fc45
       - name: gupnp
         repo_id: fedora
         location: Packages/g/gupnp-1.6.10-4.fc45.x86_64.rpm
@@ -2340,11 +2340,11 @@ data:
         size: 38586
         evr: 5-8.fc45
       - name: kernel-core
-        repo_id: updates
-        location: Packages/k/kernel-core-7.3.8-300.fc45.x86_64.rpm
-        checksum: sha256:7230f78fbcbb500ae019c712c91f2babec4a648ed06f1b47edfd7a2a22550965
-        size: 22215321
-        evr: 7.3.8-300.fc45
+        repo_id: updates-archive
+        location: kernel-core-7.3.9-300.fc45.x86_64.rpm
+        checksum: sha256:b69283c26ed2af34c9d08ab478311a5127a2c97978ee7e4b3d6fbf179faa2505
+        size: 22199325
+        evr: 7.3.9-300.fc45
       - name: kernel-headers
         repo_id: updates-archive
         location: kernel-headers-7.3.3-300.fc45.x86_64.rpm
@@ -2352,11 +2352,11 @@ data:
         size: 1849238
         evr: 7.3.3-300.fc45
       - name: kernel-modules-core
-        repo_id: updates
-        location: Packages/k/kernel-modules-core-7.3.8-300.fc45.x86_64.rpm
-        checksum: sha256:b720b97ba4b4661a11590b067280637677eb58809fea6c641dc451a0ff3833f0
-        size: 56642993
-        evr: 7.3.8-300.fc45
+        repo_id: updates-archive
+        location: kernel-modules-core-7.3.9-300.fc45.x86_64.rpm
+        checksum: sha256:1a6855cfbba1ae5e8d7e930e62bc507d4597f9cfce9291ca08a75f447cde9dbf
+        size: 56664493
+        evr: 7.3.9-300.fc45
       - name: keyutils
         repo_id: fedora
         location: Packages/k/keyutils-1.6.3-8.fc45.x86_64.rpm
@@ -2394,8 +2394,8 @@ data:
         size: 49052
         evr: 0.14.3-2.fc45
       - name: krb5-libs
-        repo_id: updates
-        location: Packages/k/krb5-libs-1.22.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: krb5-libs-1.22.3-1.fc45.x86_64.rpm
         checksum: sha256:4d9888a8c1e116a3e8c7ac20882d5749a6e9a3e9e8afcea1113837e4f2317a4c
         size: 827939
         evr: 1.22.3-1.fc45
@@ -2598,8 +2598,8 @@ data:
         size: 18489
         evr: 2.6.0-2.fc45
       - name: libavcodec-free
-        repo_id: updates
-        location: Packages/l/libavcodec-free-9.0.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libavcodec-free-9.0.3-1.fc45.x86_64.rpm
         checksum: sha256:b6f02e8bcc06612407ff2981b54a641391da72da6e54076cf4df399b8a437bd7
         size: 5531764
         evr: 9.0.3-1.fc45
@@ -2610,8 +2610,8 @@ data:
         size: 127805
         evr: 1.3.0-7.fc45
       - name: libavutil-free
-        repo_id: updates
-        location: Packages/l/libavutil-free-9.0.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libavutil-free-9.0.3-1.fc45.x86_64.rpm
         checksum: sha256:5bdc85874b758b72a4bb7ed758c59e55b387e992a251b3c41df81fa84dbe8450
         size: 394621
         evr: 9.0.3-1.fc45
@@ -2778,8 +2778,8 @@ data:
         size: 90751
         evr: 2.78-2.fc45
       - name: libcap-ng
-        repo_id: updates
-        location: Packages/l/libcap-ng-1.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libcap-ng-1.0-1.fc45.x86_64.rpm
         checksum: sha256:7668ea01a5d7d00533fbfc673858f2582f9b951b2a760af73523bfff87728dc7
         size: 36620
         evr: 1.0-1.fc45
@@ -2790,11 +2790,11 @@ data:
         size: 37687
         evr: 0.14.0-3.fc45
       - name: libcdio
-        repo_id: fedora
-        location: Packages/l/libcdio-2.3.0-2.fc45.x86_64.rpm
-        checksum: sha256:3b5d380b81f2f330406a4e338cbe759687cb7de8f2f4c9d587e1edbd7db4dde1
-        size: 262865
-        evr: 2.3.0-2.fc45
+        repo_id: updates-archive
+        location: libcdio-2.3.0-3.fc45.x86_64.rpm
+        checksum: sha256:e53683987e8fd018d32d58e1cf470c9bca493de61d31386105d11ce586440da2
+        size: 262831
+        evr: 2.3.0-3.fc45
       - name: libcdio-paranoia
         repo_id: fedora
         location: Packages/l/libcdio-paranoia-10.2+2.0.2-8.fc45.x86_64.rpm
@@ -2802,8 +2802,8 @@ data:
         size: 90603
         evr: 10.2+2.0.2-8.fc45
       - name: libcloudproviders
-        repo_id: updates
-        location: Packages/l/libcloudproviders-0.4.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libcloudproviders-0.4.2-1.fc45.x86_64.rpm
         checksum: sha256:f6f02ad3abee5e114d84523652d030687be81420276194215ef44c697ef7d9fe
         size: 48437
         evr: 0.4.2-1.fc45
@@ -2820,14 +2820,14 @@ data:
         size: 78351
         evr: 1.8.2-3.fc45
       - name: libcue
-        repo_id: updates
-        location: Packages/l/libcue-2.4.4-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libcue-2.4.4-1.fc45.x86_64.rpm
         checksum: sha256:6ac98c79f7e33805305b24137407aef2e7f7406c5785efa1ce643d1f074e9d28
         size: 38524
         evr: 2.4.4-1.fc45
       - name: libcurl
-        repo_id: updates
-        location: Packages/l/libcurl-8.21.0-13.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libcurl-8.21.0-13.fc45.x86_64.rpm
         checksum: sha256:ba1407ead7a4b62edc13fbf7408ba7e203957559cb90b88eedb5d9b377ad580d
         size: 495788
         evr: 8.21.0-13.fc45
@@ -2838,8 +2838,8 @@ data:
         size: 33656
         evr: 0.2.14-3.fc45
       - name: libdav1d
-        repo_id: updates
-        location: Packages/l/libdav1d-1.5.5-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libdav1d-1.5.5-1.fc45.x86_64.rpm
         checksum: sha256:7824664fae26585069f48c7d9b79154649c0341354d74f88adbe391861642921
         size: 681659
         evr: 1.5.5-1.fc45
@@ -3036,8 +3036,8 @@ data:
         size: 258963
         evr: 1.61-2.fc45
       - name: libgsf
-        repo_id: updates
-        location: Packages/l/libgsf-1.14.61-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libgsf-1.14.61-2.fc45.x86_64.rpm
         checksum: sha256:2fd46dc0b75617d671637d570d4f4d3a1eee987854baab61042161a912863c5e
         size: 283767
         evr: 1.14.61-2.fc45
@@ -3048,23 +3048,23 @@ data:
         size: 35749
         evr: 238-10.fc45
       - name: libguestfs
-        repo_id: updates
-        location: Packages/l/libguestfs-1.61.6-1.fc45.x86_64.rpm
-        checksum: sha256:6b4fe99e83db6941accf2e5fb07127a4ab483095102aea9e8f6ee705fc142594
-        size: 1277372
-        evr: 1:1.61.6-1.fc45
+        repo_id: updates-archive
+        location: libguestfs-1.61.7-1.fc45.x86_64.rpm
+        checksum: sha256:089f41ed78b252e7a06fe61a40e4d86883fd7636fce30864fddbe444ee4a7a42
+        size: 1279205
+        evr: 1:1.61.7-1.fc45
       - name: libguestfs-appliance
-        repo_id: updates
-        location: Packages/l/libguestfs-appliance-1.61.6-1.fc45.x86_64.rpm
-        checksum: sha256:1f81d11ec0ad17276f2cc3dd3146a8080340df1c7010467c3807a7795983e433
-        size: 3485323
-        evr: 1:1.61.6-1.fc45
+        repo_id: updates-archive
+        location: libguestfs-appliance-1.61.7-1.fc45.x86_64.rpm
+        checksum: sha256:b1581b12f3e739e7adb3bb078d120c13ffd544a7b3ec5cc08e2bc1a91535ac76
+        size: 3485698
+        evr: 1:1.61.7-1.fc45
       - name: libguestfs-xfs
-        repo_id: updates
-        location: Packages/l/libguestfs-xfs-1.61.6-1.fc45.x86_64.rpm
-        checksum: sha256:55d0877fe35b57a07f6b09ea207a040260ea882301856ba04fc6d132b0456428
-        size: 14845
-        evr: 1:1.61.6-1.fc45
+        repo_id: updates-archive
+        location: libguestfs-xfs-1.61.7-1.fc45.x86_64.rpm
+        checksum: sha256:7628c97ecc6f15e7b08d50a1b56c2eeae3937eb3fc93a42b8b5920ce8a15e0dc
+        size: 14948
+        evr: 1:1.61.7-1.fc45
       - name: libgusb
         repo_id: fedora
         location: Packages/l/libgusb-0.4.9-6.fc45.x86_64.rpm
@@ -3174,8 +3174,8 @@ data:
         size: 248418
         evr: 3.1.4.1-2.fc45
       - name: libjxl
-        repo_id: updates
-        location: Packages/l/libjxl-0.11.2-3.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libjxl-0.11.2-3.fc45.x86_64.rpm
         checksum: sha256:a30438ec4845f677cffc3691da77ae7481fabeab83c49abaedfbbbdb75233f8e
         size: 1277671
         evr: 1:0.11.2-3.fc45
@@ -3229,10 +3229,10 @@ data:
         evr: 0.2.5-4.fc45
       - name: liblerc
         repo_id: updates-archive
-        location: liblerc-4.3.0-1.fc45.x86_64.rpm
-        checksum: sha256:2c4a608731f95f251aa6fb378547ae4fbef3ad4a437ba0148998eed96d80178b
-        size: 236360
-        evr: 4.3.0-1.fc45
+        location: liblerc-4.3.1-1.fc45.x86_64.rpm
+        checksum: sha256:9a24f9a7bbf95227a555adf87428b8de9347fd9bc484e58f7bae7c38f82cac2c
+        size: 236818
+        evr: 4.3.1-1.fc45
       - name: libliftoff
         repo_id: fedora
         location: Packages/l/libliftoff-0.5.0-6.fc45.x86_64.rpm
@@ -3396,8 +3396,8 @@ data:
         size: 325796
         evr: 1.12.0-12.fc45
       - name: libpcap
-        repo_id: updates
-        location: Packages/l/libpcap-1.11.1-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libpcap-1.11.1-1.fc45.x86_64.rpm
         checksum: sha256:020111d5575dbe04691a28b45c19694604b7ed3fc96d4cef5be0e578e9b703f7
         size: 204096
         evr: 14:1.11.1-1.fc45
@@ -3450,14 +3450,14 @@ data:
         size: 132286
         evr: 2:1.6.59-1.fc45
       - name: libportal
-        repo_id: updates
-        location: Packages/l/libportal-0.11.0-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libportal-0.11.0-2.fc45.x86_64.rpm
         checksum: sha256:80a24d6b0d9639a7bc970e788d27ed23e5a298647aaf47271f336b540ce9ef1a
         size: 97962
         evr: 0.11.0-2.fc45
       - name: libportal-gtk4
-        repo_id: updates
-        location: Packages/l/libportal-gtk4-0.11.0-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libportal-gtk4-0.11.0-2.fc45.x86_64.rpm
         checksum: sha256:e86535c7b8eb73c23d9aa4424f560e85c75c338ba1a21433e7cbcc6908a46d43
         size: 17713
         evr: 0.11.0-2.fc45
@@ -3510,8 +3510,8 @@ data:
         size: 42038
         evr: 3.8.1-9.fc45
       - name: librsvg2
-        repo_id: updates
-        location: Packages/l/librsvg2-2.63.4-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: librsvg2-2.63.4-1.fc45.x86_64.rpm
         checksum: sha256:2f44d982bd495493cf58929ba9b2312ffe28e92a4aa9eb912911265f9ef2d8ac
         size: 1979909
         evr: 2.63.4-1.fc45
@@ -3601,10 +3601,10 @@ data:
         evr: 1.0.22-2.fc45
       - name: libsoup3
         repo_id: updates-archive
-        location: libsoup3-3.8.1-1.fc45.x86_64.rpm
-        checksum: sha256:7784d52cb197bae7a2e99e290d25c81ebc812eb454ffa0ef7de12b5de42fbdf6
-        size: 433412
-        evr: 3.8.1-1.fc45
+        location: libsoup3-3.8.2-2.fc45.x86_64.rpm
+        checksum: sha256:791773643f64803244dd40af1d5c9b083a5af0eac5f2c4990f6a9935ac8f8afc
+        size: 434298
+        evr: 3.8.2-2.fc45
       - name: libss
         repo_id: fedora
         location: Packages/l/libss-1.47.4-2.fc45.x86_64.rpm
@@ -3636,14 +3636,14 @@ data:
         size: 6290292
         evr: 16.2.1-3.fc45
       - name: libstemmer
-        repo_id: updates
-        location: Packages/l/libstemmer-3.2.1-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libstemmer-3.2.1-1.fc45.x86_64.rpm
         checksum: sha256:6ec2b02a3a11c352e27102b1d89cc7fa7b818b8f056a756d1366fe877437076c
         size: 149777
         evr: 3.2.1-1.fc45
       - name: libswresample-free
-        repo_id: updates
-        location: Packages/l/libswresample-free-9.0.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libswresample-free-9.0.3-1.fc45.x86_64.rpm
         checksum: sha256:a147f185e7b5763a685f5863f1fb3bacf0b9e56167ec69f2c000a7fe61e45cc1
         size: 72986
         evr: 9.0.3-1.fc45
@@ -3660,11 +3660,11 @@ data:
         size: 58192
         evr: 1.4.15-4.fc45
       - name: libtextstyle
-        repo_id: updates
-        location: Packages/l/libtextstyle-1.0-5.fc45.x86_64.rpm
-        checksum: sha256:a1b1976280677dad6f408c6d8016b2d3bbf2f03b490e3b262197615933d2fe57
-        size: 98594
-        evr: 1.0-5.fc45
+        repo_id: updates-archive
+        location: libtextstyle-1.0-6.fc45.x86_64.rpm
+        checksum: sha256:8c479cadbd385b0a316e17d5844d597d74d9acf1aff636d65f29f6bceb13fd24
+        size: 98784
+        evr: 1.0-6.fc45
       - name: libthai
         repo_id: fedora
         location: Packages/l/libthai-0.1.30-3.fc45.x86_64.rpm
@@ -3690,8 +3690,8 @@ data:
         size: 370059
         evr: 3.12.0-2.fc45
       - name: libtirpc
-        repo_id: updates
-        location: Packages/l/libtirpc-1.3.8-0.rc1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libtirpc-1.3.8-0.rc1.fc45.x86_64.rpm
         checksum: sha256:31160b3f0d71bf9baab63a8bd7ebe1a627c1fb6dec44a849640e3064b9330252
         size: 101374
         evr: 1.3.8-0.rc1.fc45
@@ -3714,8 +3714,8 @@ data:
         size: 35260
         evr: 1.2.0-4.fc45
       - name: libudisks2
-        repo_id: updates
-        location: Packages/l/libudisks2-2.12.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libudisks2-2.12.0-1.fc45.x86_64.rpm
         checksum: sha256:1b62390b25c63c0e3ed0b21378a193d83b92ee3863ccc81177034f2f0b3ec970
         size: 225656
         evr: 2.12.0-1.fc45
@@ -3732,11 +3732,11 @@ data:
         size: 81421
         evr: 1.8.3-4.fc45
       - name: liburing
-        repo_id: fedora
-        location: Packages/l/liburing-2.13-3.fc45.x86_64.rpm
-        checksum: sha256:9f0575183574b5ce486fdd9e2c417631bc4196bbeca9d343b0239c6e365fc8cc
-        size: 45531
-        evr: 2.13-3.fc45
+        repo_id: updates-archive
+        location: liburing-2.15-1.fc45.x86_64.rpm
+        checksum: sha256:1b82c673fe8a368ec8bc40e87faadc7f05bc330d28134086c4e7300846ef9b26
+        size: 46926
+        evr: 2.15-1.fc45
       - name: libusb1
         repo_id: fedora
         location: Packages/l/libusb1-1.0.30-2.fc45.x86_64.rpm
@@ -3984,8 +3984,8 @@ data:
         size: 1267477
         evr: 1.17.0-1.fc45
       - name: libwacom
-        repo_id: updates
-        location: Packages/l/libwacom-2.20.1-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libwacom-2.20.1-1.fc45.x86_64.rpm
         checksum: sha256:5a88cd92c95338f834d59d48ad0951ac2d11aefd8dfcb85fe3c2b9f01f7423ee
         size: 53858
         evr: 2.20.1-1.fc45
@@ -4116,8 +4116,8 @@ data:
         size: 79337
         evr: 1.12.1-1.fc45
       - name: libzstd
-        repo_id: updates
-        location: Packages/l/libzstd-1.6.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: libzstd-1.6.0-1.fc45.x86_64.rpm
         checksum: sha256:53be9e9c4553ab13559847b9582787452cc4b43eecda4cf891a81d641bcc9ab2
         size: 295743
         evr: 1.6.0-1.fc45
@@ -4128,14 +4128,14 @@ data:
         size: 39451
         evr: 9.4.4-1.fc45
       - name: llvm-filesystem
-        repo_id: updates
-        location: Packages/l/llvm-filesystem-23.1.6-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: llvm-filesystem-23.1.6-1.fc45.x86_64.rpm
         checksum: sha256:dcc69f945687162ba86e35b6cc604be01a3810b6a1b93d2d8cdac146e971ab33
         size: 7655
         evr: 23.1.6-1.fc45
       - name: llvm-libs
-        repo_id: updates
-        location: Packages/l/llvm-libs-23.1.6-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: llvm-libs-23.1.6-1.fc45.x86_64.rpm
         checksum: sha256:5c708ade32ae40269fa4f02e5d42fa580afeb75c9e00d2e343a8c1181472922e
         size: 37942951
         evr: 23.1.6-1.fc45
@@ -4230,8 +4230,8 @@ data:
         size: 87129
         evr: 0.5.3-2.fc45
       - name: mdadm
-        repo_id: updates
-        location: Packages/m/mdadm-4.6-3.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: mdadm-4.6-3.fc45.x86_64.rpm
         checksum: sha256:f347e1d05601029cd13c8c889ab10c3c5af8dc0146848093b080b47521fcde03
         size: 485987
         evr: 4.6-3.fc45
@@ -4248,41 +4248,41 @@ data:
         size: 50881
         evr: 0.2.5-9.fc45
       - name: mesa-dri-drivers
-        repo_id: updates
-        location: Packages/m/mesa-dri-drivers-26.2.8-1.fc45.x86_64.rpm
-        checksum: sha256:71de3c5523265a2317875333ed6350733f98e70ae41c86b815d415af36018c35
-        size: 14535379
-        evr: 26.2.8-1.fc45
+        repo_id: updates-archive
+        location: mesa-dri-drivers-26.3.2-2.fc45.x86_64.rpm
+        checksum: sha256:d6a934e28be296f2e8812bb0acd0efa2a3bdb385239d296062a3e933ae14596c
+        size: 14769842
+        evr: 26.3.2-2.fc45
       - name: mesa-filesystem
-        repo_id: updates
-        location: Packages/m/mesa-filesystem-26.2.8-1.fc45.x86_64.rpm
-        checksum: sha256:d2792aa1ec29307025e2907d544dc2b8ee0c693b58e606880f78f224d72a440b
-        size: 15488
-        evr: 26.2.8-1.fc45
+        repo_id: updates-archive
+        location: mesa-filesystem-26.3.2-2.fc45.x86_64.rpm
+        checksum: sha256:33fd73a56d4644064ca3b14458dcb207c687f66aa7c5e9a41311d4f4b5d13e61
+        size: 9059
+        evr: 26.3.2-2.fc45
       - name: mesa-libEGL
-        repo_id: updates
-        location: Packages/m/mesa-libEGL-26.2.8-1.fc45.x86_64.rpm
-        checksum: sha256:316fbc00adb0c273e4fdb561879bb3fae76aece2a9f80fd13b1ebf90845a12bf
-        size: 150163
-        evr: 26.2.8-1.fc45
+        repo_id: updates-archive
+        location: mesa-libEGL-26.3.2-2.fc45.x86_64.rpm
+        checksum: sha256:074ad5900cc8fc9455fddd73974cc44490fcea9f504fa06d37f3a8a9137b84d8
+        size: 145005
+        evr: 26.3.2-2.fc45
       - name: mesa-libGL
-        repo_id: updates
-        location: Packages/m/mesa-libGL-26.2.8-1.fc45.x86_64.rpm
-        checksum: sha256:f7cb4a1515ff1b92d4027c05fe81cff3d886913244c0f47702353b08b432e19b
-        size: 148064
-        evr: 26.2.8-1.fc45
+        repo_id: updates-archive
+        location: mesa-libGL-26.3.2-2.fc45.x86_64.rpm
+        checksum: sha256:5fdddf5bb3d398014bb0a25758e4d370d07b20350c79d703f0eaea2768a57005
+        size: 146352
+        evr: 26.3.2-2.fc45
       - name: mesa-libgbm
-        repo_id: updates
-        location: Packages/m/mesa-libgbm-26.2.8-1.fc45.x86_64.rpm
-        checksum: sha256:cec32d8140bb538d719fb720a641de81c3d6593f30ef933960fc81c734238adb
-        size: 21635
-        evr: 26.2.8-1.fc45
+        repo_id: updates-archive
+        location: mesa-libgbm-26.3.2-2.fc45.x86_64.rpm
+        checksum: sha256:7b48523cffe959e0f7bf6b87999b7661901d354708371fc89ec1c30ca1ee535e
+        size: 15223
+        evr: 26.3.2-2.fc45
       - name: mesa-vulkan-drivers
-        repo_id: updates
-        location: Packages/m/mesa-vulkan-drivers-26.2.8-1.fc45.x86_64.rpm
-        checksum: sha256:355c89da5bab154de52bfab0245c9f529a9b10c3dc08f42d8e64e89f43d128f7
-        size: 29017961
-        evr: 26.2.8-1.fc45
+        repo_id: updates-archive
+        location: mesa-vulkan-drivers-26.3.2-2.fc45.x86_64.rpm
+        checksum: sha256:3e201fc2473ae1eecfc30ffebc8b297af3b095b4d90c256d9e9b02f774c57952
+        size: 30164041
+        evr: 26.3.2-2.fc45
       - name: mkpasswd
         repo_id: fedora
         location: Packages/m/mkpasswd-5.6.6-2.fc45.x86_64.rpm
@@ -4326,14 +4326,14 @@ data:
         size: 47647
         evr: 20221221-11.fc45
       - name: nautilus
-        repo_id: updates
-        location: Packages/n/nautilus-51.2-3.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: nautilus-51.2-3.fc45.x86_64.rpm
         checksum: sha256:f9e176504cdc08069e849564528ba2b619a3300e868bfe3cf400279dc40e6fdb
         size: 2669250
         evr: 51.2-3.fc45
       - name: nautilus-extensions
-        repo_id: updates
-        location: Packages/n/nautilus-extensions-51.2-3.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: nautilus-extensions-51.2-3.fc45.x86_64.rpm
         checksum: sha256:665eab2e41f26beb287ca06d81dfaebdeabb62f774d377fc52377f502e9a8a30
         size: 37808
         evr: 51.2-3.fc45
@@ -4392,11 +4392,11 @@ data:
         size: 351947
         evr: 6.6-3.fc45
       - name: ndctl-libs
-        repo_id: fedora
-        location: Packages/n/ndctl-libs-85-2.fc45.x86_64.rpm
-        checksum: sha256:6147576e182714cf0c7faf68096d5c8f3c1097628cfabb86154767425de51e22
-        size: 92770
-        evr: 85-2.fc45
+        repo_id: updates-archive
+        location: ndctl-libs-86-1.fc45.x86_64.rpm
+        checksum: sha256:972ac4210cdd21b845f2add4db6fddd552b1fbe5cd7d8d5edb9f4eb18c084e05
+        size: 93168
+        evr: 86-1.fc45
       - name: netcat
         repo_id: fedora
         location: Packages/n/netcat-1.238-2.fc45.x86_64.rpm
@@ -4464,8 +4464,8 @@ data:
         size: 172957
         evr: 2.2.11-9.fc45
       - name: niri
-        repo_id: updates
-        location: Packages/n/niri-26.04-5.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: niri-26.04-5.fc45.x86_64.rpm
         checksum: sha256:ff93e3334746040310ced05624a98a0ec6aabc73191b0dd90c6e2d3536f7db01
         size: 7138991
         evr: 26.04-5.fc45
@@ -4476,17 +4476,17 @@ data:
         size: 10724
         evr: 0.1.3-1
       - name: noctalia
-        repo_id: updates
-        location: Packages/n/noctalia-5.7.0-1.fc45.x86_64.rpm
-        checksum: sha256:4ba40ccbf362fee03d8b870085312ed26675338fb430d01bb952d555059ac536
-        size: 15939419
-        evr: 5.7.0-1.fc45
+        repo_id: updates-archive
+        location: noctalia-5.8.0-1.fc45.x86_64.rpm
+        checksum: sha256:6754fb80b1a7a3cd5d0576aaaae2842812274b8ccf60fa65a9296480a535d252
+        size: 15974211
+        evr: 5.8.0-1.fc45
       - name: noctalia-greeter
         repo_id: terra
-        location: noctalia-greeter-0:1.7.2-1.fc45.x86_64.rpm
-        checksum: sha256:af71b249c583f8a8ff60ecea0d1bdf79b9031b1ff555edafc95053501043ab17
-        size: 2004341
-        evr: 1.7.2-1.fc45
+        location: noctalia-greeter-0:1.7.3-1.fc45.x86_64.rpm
+        checksum: sha256:879c01415be634b4299c91c3798f6e8a4f438350468ef963d7ef1dd0185813d8
+        size: 2005518
+        evr: 1.7.3-1.fc45
       - name: noopenh264
         repo_id: fedora
         location: Packages/n/noopenh264-2.6.0-5.fc45.x86_64.rpm
@@ -4500,26 +4500,26 @@ data:
         size: 26062
         evr: 1.8-5.fc45
       - name: nspr
-        repo_id: updates
-        location: Packages/n/nspr-4.41.0-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: nspr-4.41.0-2.fc45.x86_64.rpm
         checksum: sha256:3c1615f014e3e4b3173d422760a05d224e3727bf8607e2ad891de0c185ba2fa4
         size: 148840
         evr: 4.41.0-2.fc45
       - name: nss
-        repo_id: updates
-        location: Packages/n/nss-3.135.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: nss-3.135.0-1.fc45.x86_64.rpm
         checksum: sha256:3615467f6ebfd9702e614ed906ec77f390fd1abd7c299ab2483c3f7f94ebee2f
         size: 788153
         evr: 3.135.0-1.fc45
       - name: nss-softokn
-        repo_id: updates
-        location: Packages/n/nss-softokn-3.135.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: nss-softokn-3.135.0-1.fc45.x86_64.rpm
         checksum: sha256:4598ecb02a695a319f698150a9d40bd471ef797602769c06b5f0b52c91da0535
         size: 464953
         evr: 3.135.0-1.fc45
       - name: nss-softokn-freebl
-        repo_id: updates
-        location: Packages/n/nss-softokn-freebl-3.135.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: nss-softokn-freebl-3.135.0-1.fc45.x86_64.rpm
         checksum: sha256:9d3b9e341604f484052e0837902193bdf2fa821a64df898f23842b04ade5cd0a
         size: 400719
         evr: 3.135.0-1.fc45
@@ -4578,14 +4578,14 @@ data:
         size: 228333
         evr: 6.9.10-5.fc45
       - name: oo7-daemon
-        repo_id: updates
-        location: Packages/o/oo7-daemon-0.7.3-4.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: oo7-daemon-0.7.3-4.fc45.x86_64.rpm
         checksum: sha256:20dc5d8099344cf5be05e14b1c387c8d7f5c8a1be434b2d0fad6480df2f66f37
         size: 2067038
         evr: 0.7.3-4.fc45
       - name: oo7-portal
-        repo_id: updates
-        location: Packages/o/oo7-portal-0.7.3-4.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: oo7-portal-0.7.3-4.fc45.x86_64.rpm
         checksum: sha256:ebe148dd94515cb5590d706ba6d82a9485e53d14cb0f8352ef1ac94f476860a8
         size: 1390583
         evr: 0.7.3-4.fc45
@@ -4614,20 +4614,20 @@ data:
         size: 279913
         evr: 2.6.16-1.fc45
       - name: openssh
-        repo_id: updates
-        location: Packages/o/openssh-10.6p1-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: openssh-10.6p1-1.fc45.x86_64.rpm
         checksum: sha256:fce48605d74ec669de31cf1d240ad4771055c6ba9de64fa02e331bdad7a2a90b
         size: 388011
         evr: 10.6p1-1.fc45
       - name: openssh-clients
-        repo_id: updates
-        location: Packages/o/openssh-clients-10.6p1-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: openssh-clients-10.6p1-1.fc45.x86_64.rpm
         checksum: sha256:f056455d54c38ffd4b0bad47458bda4bec863538679ea2298cf81c077fef2903
         size: 850287
         evr: 10.6p1-1.fc45
       - name: openssl-libs
-        repo_id: updates
-        location: Packages/o/openssl-libs-4.0.4-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: openssl-libs-4.0.4-1.fc45.x86_64.rpm
         checksum: sha256:2a53ee1ebea1b4e38e3f92c0094766d17a83112c60e9e8b5c4c77aef5b243992
         size: 2461511
         evr: 1:4.0.4-1.fc45
@@ -4644,8 +4644,8 @@ data:
         size: 229399
         evr: 0.4.41-4.fc45
       - name: os-prober
-        repo_id: updates
-        location: Packages/o/os-prober-1.81-13.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: os-prober-1.81-13.fc45.x86_64.rpm
         checksum: sha256:19720864ccd3cde8260635f9a8c3cf00dd95a2f7a598e0f7b344fd61ef251b10
         size: 50968
         evr: 1.81-13.fc45
@@ -4680,8 +4680,8 @@ data:
         size: 59800
         evr: 1.7.2-4.fc45
       - name: pango
-        repo_id: updates
-        location: Packages/p/pango-1.58.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: pango-1.58.3-1.fc45.x86_64.rpm
         checksum: sha256:590c569c26e217a2d3c043429f6e0e695bd69f33740640de6b8f3982a16cbb6c
         size: 378003
         evr: 1.58.3-1.fc45
@@ -4698,14 +4698,14 @@ data:
         size: 646290
         evr: 3.7.13-1.fc45
       - name: passt
-        repo_id: updates
-        location: Packages/p/passt-0^20261204.ga39d958-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: passt-0^20261204.ga39d958-1.fc45.x86_64.rpm
         checksum: sha256:79d9e7aec639998924225658e0677939d155f85b3538f6a6149897a7d5fae6b3
         size: 361270
         evr: 0^20261204.ga39d958-1.fc45
       - name: patch
-        repo_id: updates
-        location: Packages/p/patch-2.8.1-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: patch-2.8.1-1.fc45.x86_64.rpm
         checksum: sha256:9c05f126a991154e452ccb01009287e14a7745004d75d718d12dc5075bb5c9c6
         size: 117391
         evr: 2.8.1-1.fc45
@@ -4866,44 +4866,44 @@ data:
         size: 116336
         evr: 1.3.3-2.fc45
       - name: pipewire
-        repo_id: updates
-        location: Packages/p/pipewire-1.6.12-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: pipewire-1.6.12-1.fc45.x86_64.rpm
         checksum: sha256:c4fc2802ec64c033ee49d82276ef64d116c59b0f1bcf664aa89e7336289849a4
         size: 145793
         evr: 1.6.12-1.fc45
       - name: pipewire-alsa
-        repo_id: updates
-        location: Packages/p/pipewire-alsa-1.6.12-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: pipewire-alsa-1.6.12-1.fc45.x86_64.rpm
         checksum: sha256:e248be4f27306e4d5b76aeb6df64137e6cb7c6526cc4719b4a7e01a60f831145
         size: 65853
         evr: 1.6.12-1.fc45
       - name: pipewire-jack-audio-connection-kit
-        repo_id: updates
-        location: Packages/p/pipewire-jack-audio-connection-kit-1.6.12-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: pipewire-jack-audio-connection-kit-1.6.12-1.fc45.x86_64.rpm
         checksum: sha256:8040deee63684b5371f80524ed2238cf08d51c697ac002997615f3fd9b721a03
         size: 12434
         evr: 1.6.12-1.fc45
       - name: pipewire-jack-audio-connection-kit-libs
-        repo_id: updates
-        location: Packages/p/pipewire-jack-audio-connection-kit-libs-1.6.12-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: pipewire-jack-audio-connection-kit-libs-1.6.12-1.fc45.x86_64.rpm
         checksum: sha256:63e05fabd2ca5050d68fa7e3fe3eb43c61c97d86b010a334ad25e8f8bcdc3e69
         size: 154843
         evr: 1.6.12-1.fc45
       - name: pipewire-libs
-        repo_id: updates
-        location: Packages/p/pipewire-libs-1.6.12-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: pipewire-libs-1.6.12-1.fc45.x86_64.rpm
         checksum: sha256:d038823725af732beb0343713dca2268fbbfead10499bc6fd9a9f56ef263ecbd
         size: 2790676
         evr: 1.6.12-1.fc45
       - name: pipewire-plugin-libcamera
-        repo_id: updates
-        location: Packages/p/pipewire-plugin-libcamera-1.6.12-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: pipewire-plugin-libcamera-1.6.12-1.fc45.x86_64.rpm
         checksum: sha256:9d9b411c90bf911f532ce4ac2dced50429dfdc94c2c73ae72b4d0a1912a9209c
         size: 77073
         evr: 1.6.12-1.fc45
       - name: pipewire-pulseaudio
-        repo_id: updates
-        location: Packages/p/pipewire-pulseaudio-1.6.12-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: pipewire-pulseaudio-1.6.12-1.fc45.x86_64.rpm
         checksum: sha256:6865cf67efa6b5eb1a7a1bc1eb4289636ce467b7ed41752fc89a759352581d92
         size: 230768
         evr: 1.6.12-1.fc45
@@ -5011,13 +5011,13 @@ data:
         evr: 17.0-11.fc45
       - name: python3
         repo_id: updates-archive
-        location: python3-3.15.2-1.fc45.x86_64.rpm
-        checksum: sha256:95c4a51c0e68cebadc5905ecf684eafb1f2c357615e5a37bc903cec414458709
-        size: 28527
-        evr: 3.15.2-1.fc45
+        location: python3-3.15.3-1.fc45.x86_64.rpm
+        checksum: sha256:5b08d90fae6120b895d4e7444b5015f3ff7095741b5671359ea3dbff31e22c3f
+        size: 28729
+        evr: 3.15.3-1.fc45
       - name: python3-audit
-        repo_id: updates
-        location: Packages/p/python3-audit-4.2.2-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: python3-audit-4.2.2-2.fc45.x86_64.rpm
         checksum: sha256:83665666fd834229d28c37554eba08d45b3d708a77c59b99f2b7d8215b7aaa5d
         size: 74942
         evr: 4.2.2-2.fc45
@@ -5052,17 +5052,17 @@ data:
         size: 417216
         evr: 3.58.1-6.fc45
       - name: python3-libguestfs
-        repo_id: updates
-        location: Packages/p/python3-libguestfs-1.61.6-1.fc45.x86_64.rpm
-        checksum: sha256:3bc29d597b77caf59be97eea704733a2261de197c220291d8c71bcceab36077e
-        size: 262912
-        evr: 1:1.61.6-1.fc45
+        repo_id: updates-archive
+        location: python3-libguestfs-1.61.7-1.fc45.x86_64.rpm
+        checksum: sha256:46982f46326f3fcd8aaa661e2dec794fdcd59bb7af86bfa4ae8133f3f346b77e
+        size: 262854
+        evr: 1:1.61.7-1.fc45
       - name: python3-libs
         repo_id: updates-archive
-        location: python3-libs-3.15.2-1.fc45.x86_64.rpm
-        checksum: sha256:cf21fa8f6d54c0d596fb973b0e810b7147de4e6864a721f96e74c0e5fa3dc6d2
-        size: 11773668
-        evr: 3.15.2-1.fc45
+        location: python3-libs-3.15.3-1.fc45.x86_64.rpm
+        checksum: sha256:1e2e81ba45996217587c2a787ce2a47de874f1db61514553223d018ed9a79bc4
+        size: 11784061
+        evr: 3.15.3-1.fc45
       - name: python3-libselinux
         repo_id: fedora
         location: Packages/p/python3-libselinux-3.11-5.fc45.x86_64.rpm
@@ -5448,8 +5448,8 @@ data:
         size: 18236
         evr: 6.1.0-1.fc45
       - name: rpm-sequoia
-        repo_id: updates
-        location: Packages/r/rpm-sequoia-1.10.3-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: rpm-sequoia-1.10.3-2.fc45.x86_64.rpm
         checksum: sha256:8b788f94825db6811cc56b55b5d3b123581bbe004aa0c4bc0d0a1886b318e0ae
         size: 969590
         evr: 1.10.3-2.fc45
@@ -5478,11 +5478,11 @@ data:
         size: 143825
         evr: 2.4.0-1.fc45
       - name: sdl2-compat
-        repo_id: fedora
-        location: Packages/s/sdl2-compat-2.32.74-1.fc45.x86_64.rpm
-        checksum: sha256:fbbc2f45bc3fe31b61049a5c2d3d2f2c83828474962417e09ad0b1840b2ac43a
-        size: 144523
-        evr: 2.32.74-1.fc45
+        repo_id: updates-archive
+        location: sdl2-compat-2.32.76-1.fc45.x86_64.rpm
+        checksum: sha256:f83b414adefde705525bf4db76e163602dd8d2b69cabfc534d378ab2fec9ced9
+        size: 144371
+        evr: 2.32.76-1.fc45
       - name: sed
         repo_id: fedora
         location: Packages/s/sed-4.10-2.fc45.x86_64.rpm
@@ -5568,14 +5568,14 @@ data:
         size: 423495
         evr: 0.16.0-9.fc45
       - name: spirv-tools-libs
-        repo_id: updates
-        location: Packages/s/spirv-tools-libs-2026.4-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: spirv-tools-libs-2026.4-1.fc45.x86_64.rpm
         checksum: sha256:6993b8d10f88c45457ac49a3ab891043fd733370c83dd0f3890a33188c455d5d
         size: 1946234
         evr: 2026.4-1.fc45
       - name: sqlite-libs
-        repo_id: updates
-        location: Packages/s/sqlite-libs-3.54.1-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: sqlite-libs-3.54.1-2.fc45.x86_64.rpm
         checksum: sha256:5bc6fb8d9a70a52c4392c95e0f4f47ad900c03260e6437230ccb8d56605be17b
         size: 843811
         evr: 3.54.1-2.fc45
@@ -5640,62 +5640,62 @@ data:
         size: 136362
         evr: 6.04-0.38.fc45
       - name: systemd
-        repo_id: updates
-        location: Packages/s/systemd-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-262.2-1.fc45.x86_64.rpm
         checksum: sha256:d11e0c6e73894bc42c04c22f608ad14b58bb191583523814b8505ff7f32f9170
         size: 4925039
         evr: 262.2-1.fc45
       - name: systemd-container
-        repo_id: updates
-        location: Packages/s/systemd-container-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-container-262.2-1.fc45.x86_64.rpm
         checksum: sha256:53094253252fa3b0248b2cf3e2b565a11a16e14d5055de1d6b87dc9032d64174
         size: 1109596
         evr: 262.2-1.fc45
       - name: systemd-import-keys
-        repo_id: updates
-        location: Packages/s/systemd-import-keys-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-import-keys-262.2-1.fc45.x86_64.rpm
         checksum: sha256:cb074d4308cc3caf2820bb90c3778e61d843dd6158d2f08e3252c5a0316655ea
         size: 61072
         evr: 262.2-1.fc45
       - name: systemd-libs
-        repo_id: updates
-        location: Packages/s/systemd-libs-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-libs-262.2-1.fc45.x86_64.rpm
         checksum: sha256:4bf1fbda6fb652a2fa8d55b1dab586a56a4653864fff1ed261f6ec0c7b1c0b7a
         size: 987796
         evr: 262.2-1.fc45
       - name: systemd-networkd
-        repo_id: updates
-        location: Packages/s/systemd-networkd-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-networkd-262.2-1.fc45.x86_64.rpm
         checksum: sha256:814523d1254a66e07ab3a6a919b88f04799a24a06ca516d2cb4e4872e333c47d
         size: 878998
         evr: 262.2-1.fc45
       - name: systemd-pam
-        repo_id: updates
-        location: Packages/s/systemd-pam-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-pam-262.2-1.fc45.x86_64.rpm
         checksum: sha256:2a25e673868ce9cd0dc9b8c75d78163fe17eba19ca19803d18ee3b611847e30b
         size: 518332
         evr: 262.2-1.fc45
       - name: systemd-resolved
-        repo_id: updates
-        location: Packages/s/systemd-resolved-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-resolved-262.2-1.fc45.x86_64.rpm
         checksum: sha256:522cb1498f47f6204fa3f966f154d6c94e7c95407c7f428c8acac2377a569351
         size: 307870
         evr: 262.2-1.fc45
       - name: systemd-shared
-        repo_id: updates
-        location: Packages/s/systemd-shared-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-shared-262.2-1.fc45.x86_64.rpm
         checksum: sha256:01103270d9eae009702a8d96069de6af9cbc351bb75bfc97214c82fd329c44fe
         size: 2387620
         evr: 262.2-1.fc45
       - name: systemd-sysusers
-        repo_id: updates
-        location: Packages/s/systemd-sysusers-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-sysusers-262.2-1.fc45.x86_64.rpm
         checksum: sha256:c9f9b3a58da0932f2cb02ef51bbcd1dac907e662749259b0cc20cd54540d7bad
         size: 57630
         evr: 262.2-1.fc45
       - name: systemd-udev
-        repo_id: updates
-        location: Packages/s/systemd-udev-262.2-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: systemd-udev-262.2-1.fc45.x86_64.rpm
         checksum: sha256:dc2eb9ced2466c3f4b98df199c01b7aeaa7b0d3348d0c7c3a0e1de28d189c111
         size: 3142314
         evr: 262.2-1.fc45
@@ -5742,14 +5742,14 @@ data:
         size: 908481
         evr: 5.8-1.fc45
       - name: tpm2-tss
-        repo_id: updates
-        location: Packages/t/tpm2-tss-4.2.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: tpm2-tss-4.2.3-1.fc45.x86_64.rpm
         checksum: sha256:9ab26accf2d55ba2b08df16ec9244a57c61085cb3b2968d2c2164e67b37bf735
         size: 464369
         evr: 4.2.3-1.fc45
       - name: tpm2-tss-fapi
-        repo_id: updates
-        location: Packages/t/tpm2-tss-fapi-4.2.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: tpm2-tss-fapi-4.2.3-1.fc45.x86_64.rpm
         checksum: sha256:30547873ac0a4451b0e218431c5a4e4cbdbcaa6ddfe93b77f259954c60c4c5c0
         size: 379337
         evr: 4.2.3-1.fc45
@@ -5772,20 +5772,20 @@ data:
         size: 172439
         evr: 2.3-14.fc45
       - name: udisks2
-        repo_id: updates
-        location: Packages/u/udisks2-2.12.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: udisks2-2.12.0-1.fc45.x86_64.rpm
         checksum: sha256:7cae2b61bb5d21a7160de88b641af0816276c36dfb4550999d377d91709f0465
         size: 605481
         evr: 2.12.0-1.fc45
       - name: unbound-anchor
-        repo_id: updates
-        location: Packages/u/unbound-anchor-1.26.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: unbound-anchor-1.26.3-1.fc45.x86_64.rpm
         checksum: sha256:d471538d79a8de2c8e21ef16bdbcfb6c266852169e93e39d0293bc7f850200cb
         size: 42269
         evr: 1.26.3-1.fc45
       - name: unbound-libs
-        repo_id: updates
-        location: Packages/u/unbound-libs-1.26.3-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: unbound-libs-1.26.3-1.fc45.x86_64.rpm
         checksum: sha256:75e1b277d720c795e8960dbbaf0a18106ba7ee2ec7e7dcb8f815535a18a98d15
         size: 629711
         evr: 1.26.3-1.fc45
@@ -5796,17 +5796,17 @@ data:
         size: 204366
         evr: 6.0-71.fc45
       - name: upower
-        repo_id: fedora
-        location: Packages/u/upower-1.91.5-1.fc45.x86_64.rpm
-        checksum: sha256:9a12542effad810b9a485034eab54db13f920330928dc329debbbe0f7afb8dfc
-        size: 138199
-        evr: 1.91.5-1.fc45
+        repo_id: updates-archive
+        location: upower-1.91.6-1.fc45.x86_64.rpm
+        checksum: sha256:7364473bcab44b0ed69f4a823209f09fa0c67de257254a7a59a5a2414e932765
+        size: 142047
+        evr: 1.91.6-1.fc45
       - name: upower-libs
-        repo_id: fedora
-        location: Packages/u/upower-libs-1.91.5-1.fc45.x86_64.rpm
-        checksum: sha256:ae9362b12c34b1678e095724484d3fda0372b9f16a17e4b933b37bd9900fd625
-        size: 61631
-        evr: 1.91.5-1.fc45
+        repo_id: updates-archive
+        location: upower-libs-1.91.6-1.fc45.x86_64.rpm
+        checksum: sha256:fe28a803f8e1e81b2eac6953e8b145d33409aac64eb68d031a81bd6eac05b4e3
+        size: 63132
+        evr: 1.91.6-1.fc45
       - name: usbmuxd
         repo_id: fedora
         location: Packages/u/usbmuxd-1.1.1^20251205git3ded00c-2.fc45.x86_64.rpm
@@ -5850,8 +5850,8 @@ data:
         size: 596999
         evr: 2.42.4-1.fc45
       - name: vim-minimal
-        repo_id: updates
-        location: Packages/v/vim-minimal-9.2.1514-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: vim-minimal-9.2.1514-1.fc45.x86_64.rpm
         checksum: sha256:ce160a68b6559c842dc03a08e2ea3ce44f9146a7dc1dee4554f331c036ad4cb4
         size: 921094
         evr: 2:9.2.1514-1.fc45
@@ -5874,8 +5874,8 @@ data:
         size: 313142
         evr: 11.0-20.fc45
       - name: virtiofsd
-        repo_id: updates
-        location: Packages/v/virtiofsd-1.15.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: virtiofsd-1.15.0-1.fc45.x86_64.rpm
         checksum: sha256:80d7d9516fa0a8e7fc5932bb00d0a58dde688b66d326d02a4c074efc9f28bed4
         size: 1001743
         evr: 1.15.0-1.fc45
@@ -5892,20 +5892,20 @@ data:
         size: 155254
         evr: 0.3.12-33.fc45
       - name: vte-profile
-        repo_id: fedora
-        location: Packages/v/vte-profile-0.84.1-1.fc45.x86_64.rpm
-        checksum: sha256:2c7995db74c7ff5c92ac0a98e50cd237542dbd09dec5585db053834e7833db41
-        size: 28761
-        evr: 0.84.1-1.fc45
+        repo_id: updates-archive
+        location: vte-profile-0.84.3-1.fc45.x86_64.rpm
+        checksum: sha256:86f5cc07a395ad5158f3a224c21e7cb1219506c2e347ba065efab9fd37a151b7
+        size: 28582
+        evr: 0.84.3-1.fc45
       - name: vte291
-        repo_id: fedora
-        location: Packages/v/vte291-0.84.1-1.fc45.x86_64.rpm
-        checksum: sha256:a7013ef275d9e76eaaa62d976455f2a493d8091d345dfa4b33371fe37449591f
-        size: 516184
-        evr: 0.84.1-1.fc45
+        repo_id: updates-archive
+        location: vte291-0.84.3-1.fc45.x86_64.rpm
+        checksum: sha256:43d83c6c9435aea0619673b51d32d756626641d611bdbeb4245e2e221d41e1ae
+        size: 517123
+        evr: 0.84.3-1.fc45
       - name: vulkan-loader
-        repo_id: updates
-        location: Packages/v/vulkan-loader-1.4.363.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: vulkan-loader-1.4.363.0-1.fc45.x86_64.rpm
         checksum: sha256:e199ada1ba041fd77c08872f03165a6ed62b1f919a9fb83efa4e51a7e8dbcf26
         size: 197952
         evr: 1.4.363.0-1.fc45
@@ -5916,8 +5916,8 @@ data:
         size: 246531
         evr: 5.9.0-3.fc45
       - name: waybar
-        repo_id: updates
-        location: Packages/w/waybar-0.16.0-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: waybar-0.16.0-2.fc45.x86_64.rpm
         checksum: sha256:c77e3caa8fe887af3da5eefac0b86a45a35659b2ceacb84c9860810566dcadd9
         size: 1356410
         evr: 0.16.0-2.fc45
@@ -5928,11 +5928,11 @@ data:
         size: 450218
         evr: 2.1-11.fc45
       - name: which
-        repo_id: fedora
-        location: Packages/w/which-2.25-2.fc45.x86_64.rpm
-        checksum: sha256:49452e8afb6a31368610447a3ec5f78dbe3bcadfaa7af6b56e6a24ed1ab2e160
-        size: 43191
-        evr: 2.25-2.fc45
+        repo_id: updates-archive
+        location: which-2.26-1.fc45.x86_64.rpm
+        checksum: sha256:e2b874c628056601e48862c201c30aeab868bfb7acd48086f6b07fc44e4f7697
+        size: 43178
+        evr: 2.26-1.fc45
       - name: wireplumber
         repo_id: updates
         location: Packages/w/wireplumber-0.5.19-1.fc45.x86_64.rpm
@@ -6012,20 +6012,20 @@ data:
         size: 146820
         evr: 1.15.3-6.fc45
       - name: xdg-desktop-portal-wlr
-        repo_id: updates
-        location: Packages/x/xdg-desktop-portal-wlr-0.9.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: xdg-desktop-portal-wlr-0.9.0-1.fc45.x86_64.rpm
         checksum: sha256:41a77083faa34415c415058481b216d26f96ce9b8121bad53dd68ccca238214e
         size: 68701
         evr: 0.9.0-1.fc45
       - name: xen-libs
-        repo_id: updates
-        location: Packages/x/xen-libs-4.21.3-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: xen-libs-4.21.3-2.fc45.x86_64.rpm
         checksum: sha256:241f80d50b04e6c604aefc297b104f0a659ecc1f0e5dd50e7cfb7fb8c1748b64
         size: 692007
         evr: 4.21.3-2.fc45
       - name: xen-licenses
-        repo_id: updates
-        location: Packages/x/xen-licenses-4.21.3-2.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: xen-licenses-4.21.3-2.fc45.x86_64.rpm
         checksum: sha256:6b09d969575e498e6001e8067d78b3e155b02301cbf7f528004c62aff0c42e04
         size: 47151
         evr: 4.21.3-2.fc45
@@ -6126,8 +6126,8 @@ data:
         size: 92600
         evr: 2.3.3-6.fc45
       - name: zstd
-        repo_id: updates
-        location: Packages/z/zstd-1.6.0-1.fc45.x86_64.rpm
+        repo_id: updates-archive
+        location: zstd-1.6.0-1.fc45.x86_64.rpm
         checksum: sha256:fdf4180106732a6a4689a47cb3ac6dbedff0234b6641a01336f188cbcd0ccb5d
         size: 206212
         evr: 1.6.0-1.fc45
