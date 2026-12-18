@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Udiskie
+Comment=Mount removable drives automatically
+Exec=udiskie --notify --no-tray
+Terminal=false
+NoDisplay=true
