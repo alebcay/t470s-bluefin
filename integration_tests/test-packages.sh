@@ -56,7 +56,7 @@ for PACKAGE in "${REMOVED_PACKAGES[@]}"; do
 done
 
 echo 'Checking binaries...'
-for BINARY in niri greetd tlp zcfan throttled starship; do
+for BINARY in niri greetd tlp zcfan throttled starship luciole udiskie; do
 	if command -v "$BINARY" >/dev/null 2>&1; then
 		echo "OK: ${BINARY} on PATH"
 	else

@@ -12,6 +12,12 @@ packages:
   # TLP's own tlp-pd provides the same PowerProfiles D-Bus API.
   - power-profiles-daemon
 
+  # Replace GNOME Files (Nautilus) with Luciole
+  - nautilus
+  - nautilus-extensions
+  - nautilus-python
+  - ghostty-nautilus
+
   # Strip GNOME desktop to the minimum — we use niri + Noctalia + greetd/noctalia-greeter
   - gdm
   - gnome-shell

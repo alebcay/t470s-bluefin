@@ -13,6 +13,13 @@ REQUIRED_FILES=(
 	/usr/lib/tmpfiles.d/noctalia-greeter.conf
 	/usr/lib/systemd/system/cjk-fonts-flatpak.service
 	/usr/lib/systemd/system/setsebool-domain-kernel-load-modules.service
+	/usr/libexec/gvfs-udisks2-volume-monitor
+	/usr/share/xdg-desktop-portal/portals/luciole.portal
+	/usr/share/dbus-1/services/dev.noctalia.luciole.FileManager1.service
+	/usr/share/dbus-1/services/org.freedesktop.impl.portal.desktop.luciole.service
+	/usr/share/applications/dev.noctalia.luciole.desktop
+	/usr/share/applications/dev.noctalia.luciole-chooser.desktop
+	/etc/xdg/autostart/udiskie.desktop
 	/usr/share/cjk-fonts-flatpak/fonts.conf
 	/etc/skel/.var/app/org.mozilla.firefox/config/fontconfig/fonts.conf
 	'/usr/share/fonts/archivo/Archivo[wdth,wght].ttf'
@@ -27,6 +34,8 @@ FORBIDDEN_FILES=(
 	/etc/systemd/user/graphical-session.target.wants/compass.service
 	/usr/share/glib-2.0/schemas/zz1-bluefin-compass.gschema.override
 	/etc/dconf/db/distro.d/07-bluefin-compass
+	/usr/share/dbus-1/services/org.freedesktop.FileManager1.service
+	/usr/share/applications/org.gnome.Nautilus.desktop
 )
 
 FAILED=0
@@ -79,6 +88,36 @@ if fc-match -f '%{family}\n' Archivo 2>/dev/null | grep -q 'Archivo'; then
 	echo 'OK: Archivo is available to fontconfig'
 else
 	fail 'fontconfig cannot resolve Archivo'
+fi
+
+if grep -q '^Interfaces=org.freedesktop.impl.portal.FileChooser' /usr/share/xdg-desktop-portal/portals/luciole.portal; then
+	echo 'OK: Luciole portal provides FileChooser'
+else
+	fail 'Luciole portal does not provide FileChooser'
+fi
+
+if grep -q '^Name=org.freedesktop.FileManager1$' /usr/share/dbus-1/services/dev.noctalia.luciole.FileManager1.service; then
+	echo 'OK: Luciole provides org.freedesktop.FileManager1'
+else
+	fail 'Luciole FileManager1 service is not configured correctly'
+fi
+
+if grep -q '^org.freedesktop.impl.portal.FileChooser=luciole;gtk$' /etc/xdg-desktop-portal/niri-portals.conf; then
+	echo 'OK: portal config prefers Luciole FileChooser'
+else
+	fail 'portal config does not prefer Luciole FileChooser'
+fi
+
+if grep -q '^inode/directory=dev.noctalia.luciole.desktop$' /etc/xdg/mimeapps.list; then
+	echo 'OK: Luciole is the default file manager'
+else
+	fail 'inode/directory does not default to Luciole'
+fi
+
+if grep -q '^Exec=udiskie ' /etc/xdg/autostart/udiskie.desktop; then
+	echo 'OK: udiskie autostart entry is configured'
+else
+	fail 'udiskie autostart entry is not configured'
 fi
 
 if [ "$FAILED" -gt 0 ]; then

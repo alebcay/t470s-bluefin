@@ -68,6 +68,23 @@ curl -fsSL -o "/tmp/${THROTTLED_RPM}" \
 echo "${THROTTLED_SHA256}  /tmp/${THROTTLED_RPM}" | sha256sum -c -
 dnf5 install -y --nogpgcheck "/tmp/${THROTTLED_RPM}"
 
+# Set Luciole as the default file manager while keeping the base MIME defaults.
+python3 - <<'PY'
+from pathlib import Path
+
+path = Path('/etc/xdg/mimeapps.list')
+text = path.read_text() if path.exists() else ''
+entry = 'inode/directory=dev.noctalia.luciole.desktop'
+if entry not in text.splitlines():
+    header = '[Default Applications]\n'
+    if header in text:
+        text = text.replace(header, f'{header}{entry}\n', 1)
+    else:
+        text = f'{header}{entry}\n' + text
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text)
+PY
+
 # ---------------------------------------------------------------------------
 # GrapheneOS hardened_malloc (light variant), following secureblue's layered
 # activation model:
