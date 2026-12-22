@@ -4,7 +4,7 @@ COPY build_files /
 
 # Base Image
 # ghcr.io/ublue-os/bluefin:stable
-FROM ghcr.io/ublue-os/bluefin@sha256:1a8887e5abec9911a608044544d4bac374c5389358bacac6777a0fbef02f684e
+FROM ghcr.io/ublue-os/bluefin@sha256:76865ba9445f1fc5e9c6758a3a2ce679c1a5a9e9863bf97ef6db006367dfc2c7
 
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:latest
