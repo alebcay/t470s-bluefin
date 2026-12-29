@@ -413,11 +413,11 @@ data:
         size: 503689
         evr: 20251212-2.fc45
       - name: passt-selinux
-        repo_id: updates-archive
-        location: passt-selinux-0^20261204.ga39d958-1.fc45.noarch.rpm
-        checksum: sha256:27a3364703d54e44e613bbdcf9e8a76787b5edd3cdfabc995be04a8cf86b8a77
-        size: 31290
-        evr: 0^20261204.ga39d958-1.fc45
+        repo_id: updates
+        location: Packages/p/passt-selinux-0^20261223.g4f22a85-1.fc45.noarch.rpm
+        checksum: sha256:a2633aca88f5fa19df0877273c6d45f68eeb46be5ed98ab06cbb30e906050c18
+        size: 31286
+        evr: 0^20261223.g4f22a85-1.fc45
       - name: pcre2-syntax
         repo_id: updates-archive
         location: pcre2-syntax-10.49-1.fc45.noarch.rpm
@@ -1704,11 +1704,11 @@ data:
         size: 104617
         evr: 3.18.3-1.fc45
       - name: fuzzel
-        repo_id: updates-archive
-        location: fuzzel-1.15.0-1.fc45.x86_64.rpm
-        checksum: sha256:4677dbba50371aa45c047b31e779cc5d6b1f741e4b46a730eb0385101a9cad7a
-        size: 153554
-        evr: 1.15.0-1.fc45
+        repo_id: updates
+        location: Packages/f/fuzzel-1.15.1-1.fc45.x86_64.rpm
+        checksum: sha256:8157fe04650f99f1d58dde6718b643e8a8662696c683b7329ad47c96c44067d4
+        size: 154021
+        evr: 1.15.1-1.fc45
       - name: game-music-emu
         repo_id: fedora
         location: Packages/g/game-music-emu-0.6.5-2.fc45.x86_64.rpm
@@ -3666,11 +3666,11 @@ data:
         size: 2721386
         evr: 5.11.0-3.fc45
       - name: librabbitmq
-        repo_id: updates-archive
-        location: librabbitmq-0.18.1-1.fc45.x86_64.rpm
-        checksum: sha256:4e72fb6bd0e4868a8197b57580b15cd167e2c3424f3e71f77c90d43af27a6772
-        size: 45649
-        evr: 0.18.1-1.fc45
+        repo_id: updates
+        location: Packages/l/librabbitmq-0.18.2-1.fc45.x86_64.rpm
+        checksum: sha256:ddd1f589983cf02384fd3e638178d2ccbd345587c19af69c037b5f6418267631
+        size: 45687
+        evr: 0.18.2-1.fc45
       - name: librados2
         repo_id: updates
         location: Packages/l/librados2-21.2.1-1.fc45.x86_64.rpm
@@ -4980,11 +4980,11 @@ data:
         size: 646290
         evr: 3.7.13-1.fc45
       - name: passt
-        repo_id: updates-archive
-        location: passt-0^20261204.ga39d958-1.fc45.x86_64.rpm
-        checksum: sha256:79d9e7aec639998924225658e0677939d155f85b3538f6a6149897a7d5fae6b3
-        size: 361270
-        evr: 0^20261204.ga39d958-1.fc45
+        repo_id: updates
+        location: Packages/p/passt-0^20261223.g4f22a85-1.fc45.x86_64.rpm
+        checksum: sha256:d73d49af15a1f6b8aff780363fefa5224fcef56cf00375000163d2ca8f3c1ecc
+        size: 363615
+        evr: 0^20261223.g4f22a85-1.fc45
       - name: patch
         repo_id: updates-archive
         location: patch-2.8.1-1.fc45.x86_64.rpm
@@ -6300,11 +6300,11 @@ data:
         size: 71425
         evr: 0.18.5-2.fc45
       - name: wlroots
-        repo_id: fedora
-        location: Packages/w/wlroots-0.20.2-2.fc45.x86_64.rpm
-        checksum: sha256:fd44a762d413d34c3823e3fa8acce5cce24e18e1af8ce60b83fc60b29dd0543d
-        size: 509114
-        evr: 0.20.2-2.fc45
+        repo_id: updates
+        location: Packages/w/wlroots-0.20.3-1.fc45.x86_64.rpm
+        checksum: sha256:5c7d4e23b0197de1c335f96d6d22a472fef407838573f747fc5490c926c6c963
+        size: 509440
+        evr: 0.20.3-1.fc45
       - name: xcb-util
         repo_id: fedora
         location: Packages/x/xcb-util-0.4.1-10.fc45.x86_64.rpm
